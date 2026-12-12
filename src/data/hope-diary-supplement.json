@@ -1,0 +1,5275 @@
+[
+  {
+    "label": "Table S0",
+    "title": "Administered Items and Response Scales",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Construct",
+          "Item",
+          "Administered Chinese wording",
+          "English rendering"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "swb1",
+            "今天，我感到快乐。",
+            "Today, I felt happy."
+          ],
+          [
+            "Positive affect",
+            "swb2",
+            "今天，我感到兴奋。",
+            "Today, I felt excited."
+          ],
+          [
+            "Positive affect",
+            "swb3",
+            "今天，我感到放松。",
+            "Today, I felt relaxed."
+          ],
+          [
+            "Positive affect",
+            "swb4",
+            "今天，我感到满意。",
+            "Today, I felt satisfied."
+          ],
+          [
+            "Negative affect",
+            "swb5",
+            "今天，我感到愤怒。",
+            "Today, I felt angry."
+          ],
+          [
+            "Negative affect",
+            "swb6",
+            "今天，我感到焦虑。",
+            "Today, I felt anxious."
+          ],
+          [
+            "Negative affect",
+            "swb7",
+            "今天，我感到沮丧。",
+            "Today, I felt down."
+          ],
+          [
+            "Negative affect",
+            "swb8",
+            "今天，我感到悲伤。",
+            "Today, I felt sad."
+          ],
+          [
+            "Need satisfaction: autonomy",
+            "swb9",
+            "今天，我可以做我认为有趣或重要的事情。",
+            "Today, I could do things that I found interesting or important."
+          ],
+          [
+            "Need satisfaction: relatedness",
+            "swb10",
+            "今天，我与交往的人相处融洽。",
+            "Today, I got along well with the people I interacted with."
+          ],
+          [
+            "Need satisfaction: competence",
+            "swb11",
+            "今天，我能够胜任我所做的事情。",
+            "Today, I felt capable of doing the things I did."
+          ],
+          [
+            "Academic stress",
+            "stress",
+            "请对自己在今天所承受的学业压力进行评分。",
+            "Please rate the academic stress you experienced today."
+          ],
+          [
+            "State hope: pathways",
+            "hope1",
+            "今天，我陷入困境的时候，我会想出各种办法让自己摆脱困境。",
+            "Today, when I found myself in difficulty, I could think of different ways to get out of it."
+          ],
+          [
+            "State hope: agency",
+            "hope2",
+            "今天，我精力充沛地追求我的目标。",
+            "Today, I pursued my goals energetically."
+          ],
+          [
+            "State hope: pathways",
+            "hope3",
+            "今天，我有很多方法可以解决我面临的问题。",
+            "Today, I could think of many ways to solve the problems I faced."
+          ],
+          [
+            "State hope: agency",
+            "hope4",
+            "今天，我认为自己是相当成功的。",
+            "Today, I thought of myself as quite successful."
+          ],
+          [
+            "State hope: pathways",
+            "hope5",
+            "今天，我想出许多办法去实现我当前的目标。",
+            "Today, I thought of many ways to reach my current goals."
+          ],
+          [
+            "State hope: agency",
+            "hope6",
+            "今天，我正在实现为自己设定的目标。",
+            "Today, I was reaching the goals I had set for myself."
+          ]
+        ],
+        "note": "Note. Affect and need satisfaction used six response options, from 1 (very untrue) to 6 (very true). State hope used eight options, from 1 (completely untrue) to 8 (completely true). Academic stress used a single item scored from 1 (no stress) to 10 (extreme stress). Composite scores are item means when all contributing items are valid. Negative-affect items were scored in the original direction."
+      }
+    ]
+  },
+  {
+    "label": "Table S1",
+    "title": "Sample Flow, Daily Completion, and Analysis-Specific Sample Sizes",
+    "panels": [
+      {
+        "title": "A. Sample definitions",
+        "headers": [
+          "Sample",
+          "Item",
+          "Participants",
+          "Planned",
+          "Observed",
+          "Core-complete",
+          "Completion rate",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Full sample",
+            "All 359 participants; model-specific analyses require valid values on the model variables",
+            "359",
+            "2513",
+            "2061",
+            "2040",
+            "",
+            ""
+          ],
+          [
+            "Primary sample",
+            "At least 3 days with PA, NA, need satisfaction, hope, and academic stress all valid",
+            "311",
+            "2177",
+            "2006",
+            "1989",
+            "",
+            ""
+          ],
+          [
+            "Complete 7-day sample",
+            "All 7 days have valid PA, NA, need satisfaction, hope, and academic stress",
+            "192",
+            "1344",
+            "1344",
+            "1344",
+            "",
+            ""
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "B. Daily completion in primary sample",
+        "headers": [
+          "Item",
+          "Participants",
+          "Planned",
+          "Observed",
+          "Core-complete",
+          "Completion rate"
+        ],
+        "rows": [
+          [
+            "Day 1",
+            "",
+            "311",
+            "290",
+            "290",
+            "93.2%"
+          ],
+          [
+            "Day 2",
+            "",
+            "311",
+            "299",
+            "299",
+            "96.1%"
+          ],
+          [
+            "Day 3",
+            "",
+            "311",
+            "291",
+            "290",
+            "93.2%"
+          ],
+          [
+            "Day 4",
+            "",
+            "311",
+            "293",
+            "293",
+            "94.2%"
+          ],
+          [
+            "Day 5",
+            "",
+            "311",
+            "288",
+            "288",
+            "92.6%"
+          ],
+          [
+            "Day 6",
+            "",
+            "311",
+            "291",
+            "277",
+            "89.1%"
+          ],
+          [
+            "Day 7",
+            "",
+            "311",
+            "254",
+            "252",
+            "81.0%"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "C. Analysis-specific sample sizes in primary sample",
+        "headers": [
+          "Item",
+          "Participants",
+          "Planned",
+          "Observed",
+          "Core-complete",
+          "Completion rate",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Linear time trend: Hope",
+            "311",
+            "",
+            "2001",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Linear time trend: Academic stress",
+            "311",
+            "",
+            "2006",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Linear time trend: Need satisfaction",
+            "311",
+            "",
+            "1995",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Linear time trend: Positive affect",
+            "311",
+            "",
+            "2004",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Primary model (three uncorrelated random slopes): Positive affect",
+            "311",
+            "",
+            "1990",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Sensitivity model (random intercept only): Positive affect",
+            "311",
+            "",
+            "1990",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Sensitivity model (random intercept + Hope slope): Positive affect",
+            "311",
+            "",
+            "1990",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Exploratory Hope × Academic Stress: Positive affect",
+            "311",
+            "",
+            "1990",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Exploratory Hope × Gender: Positive affect",
+            "311",
+            "",
+            "1990",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Exploratory Hope × Academic Stress × Need Satisfaction: Positive affect",
+            "311",
+            "",
+            "1990",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Prior-day model: Positive affect",
+            "311",
+            "",
+            "1619",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Prior-day model adjusted for current-day states: Positive affect",
+            "311",
+            "",
+            "1606",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Linear time trend: Negative affect",
+            "311",
+            "",
+            "2005",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Primary model (three uncorrelated random slopes): Negative affect",
+            "311",
+            "",
+            "1990",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Sensitivity model (random intercept only): Negative affect",
+            "311",
+            "",
+            "1990",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Sensitivity model (random intercept + Hope slope): Negative affect",
+            "311",
+            "",
+            "1990",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Exploratory Hope × Academic Stress: Negative affect",
+            "311",
+            "",
+            "1990",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Exploratory Hope × Gender: Negative affect",
+            "311",
+            "",
+            "1990",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Exploratory Hope × Academic Stress × Need Satisfaction: Negative affect",
+            "311",
+            "",
+            "1990",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Prior-day model: Negative affect",
+            "311",
+            "",
+            "1622",
+            "",
+            "",
+            "Converged, non-singular"
+          ],
+          [
+            "Prior-day model adjusted for current-day states: Negative affect",
+            "311",
+            "",
+            "1608",
+            "",
+            "",
+            "Converged, non-singular"
+          ]
+        ],
+        "note": "Note. Core-complete participant-days require all five core variables simultaneously. Model-complete observations require the corresponding affect outcome and the three daily predictors; consequently, each primary model used 1,990 observations, whereas 1,989 participant-days were complete on all five core variables. Day 7 had the lowest primary-sample core completion rate."
+      }
+    ]
+  },
+  {
+    "label": "Table S2",
+    "title": "Descriptive Statistics, Reliability, and Original-Scale Daily Means",
+    "panels": [
+      {
+        "title": "A. Descriptive statistics and reliability",
+        "headers": [
+          "Variable",
+          "N",
+          "Observations",
+          "Mean",
+          "SD",
+          "Range",
+          "ICC",
+          "Daily alpha range",
+          "Omega within",
+          "Omega between"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "311",
+            "2004",
+            "3.407",
+            "1.205",
+            "1.000 to 6.000",
+            ".361",
+            ".846 to .924",
+            ".882",
+            ".963"
+          ],
+          [
+            "Negative affect",
+            "311",
+            "2005",
+            "3.045",
+            "1.131",
+            "1.000 to 6.000",
+            ".391",
+            ".807 to .884",
+            ".785",
+            ".919"
+          ],
+          [
+            "Need satisfaction",
+            "311",
+            "1995",
+            "3.773",
+            "1.099",
+            "1.000 to 6.000",
+            ".507",
+            ".586 to .819",
+            ".654",
+            ".870"
+          ],
+          [
+            "Hope",
+            "311",
+            "2001",
+            "4.480",
+            "1.707",
+            "1.000 to 8.000",
+            ".666",
+            ".887 to .961",
+            ".867",
+            ".975"
+          ],
+          [
+            "Academic stress",
+            "311",
+            "2006",
+            "5.806",
+            "2.101",
+            "1.000 to 10.000",
+            ".541",
+            "Not applicable (single item)",
+            "",
+            ""
+          ]
+        ],
+        "note": "Note. Omega values are two-level CFA composite reliability estimates obtained with MLR. The need-satisfaction composite covers three distinct facets. The two-level one-factor model for these three items is just-identified (df = 0), and its omega does not establish construct validity. Academic stress was measured with a single item, so internal consistency could not be estimated."
+      },
+      {
+        "title": "B. Original-scale daily means and valid counts",
+        "headers": [
+          "Diary day",
+          "Positive affect",
+          "Negative affect",
+          "Hope",
+          "Academic stress",
+          "Need satisfaction"
+        ],
+        "rows": [
+          [
+            "1 (Wed)",
+            "3.416 (290)",
+            "3.064 (290)",
+            "4.679 (290)",
+            "5.641 (290)",
+            "3.969 (290)"
+          ],
+          [
+            "2 (Thu)",
+            "3.512 (299)",
+            "2.863 (299)",
+            "4.613 (299)",
+            "5.542 (299)",
+            "3.881 (299)"
+          ],
+          [
+            "3 (Fri)",
+            "3.458 (290)",
+            "2.926 (291)",
+            "4.560 (291)",
+            "5.608 (291)",
+            "3.819 (291)"
+          ],
+          [
+            "4 (Sat)",
+            "3.421 (293)",
+            "3.139 (293)",
+            "4.553 (293)",
+            "5.584 (293)",
+            "3.759 (293)"
+          ],
+          [
+            "5 (Sun)",
+            "3.882 (288)",
+            "2.910 (288)",
+            "4.533 (288)",
+            "5.844 (288)",
+            "3.904 (288)"
+          ],
+          [
+            "6 (Mon)",
+            "3.175 (290)",
+            "3.103 (291)",
+            "4.330 (286)",
+            "6.313 (291)",
+            "3.623 (281)"
+          ],
+          [
+            "7 (Tue)",
+            "2.926 (254)",
+            "3.353 (253)",
+            "4.028 (254)",
+            "6.165 (254)",
+            "3.404 (253)"
+          ]
+        ],
+        "note": "Note. Panel B cells are mean (n), where n counts valid participant-day scores on that day. Figure 3 rescales these means to percent of maximum possible."
+      }
+    ]
+  },
+  {
+    "label": "Table S3",
+    "title": "Linear Time Trends and Categorical-Day Comparisons",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Variable",
+          "B",
+          "SE",
+          "df",
+          "95% CI",
+          "p",
+          "FDR p (five trends)",
+          "Linear AIC",
+          "Categorical AIC",
+          "Linear BIC",
+          "Categorical BIC",
+          "LR χ²",
+          "Δdf",
+          "LR p"
+        ],
+        "rows": [
+          [
+            "Hope",
+            "−0.091",
+            "0.011",
+            "1695.1",
+            "[−0.113, −0.070]",
+            "< .001",
+            "< .001",
+            "6394.3",
+            "6386.2",
+            "6416.7",
+            "6436.6",
+            "18.08",
+            "5",
+            ".003"
+          ],
+          [
+            "Academic stress",
+            "0.108",
+            "0.016",
+            "1702.2",
+            "[0.077, 0.140]",
+            "< .001",
+            "< .001",
+            "7766.8",
+            "7757",
+            "7789.2",
+            "7807.4",
+            "19.81",
+            "5",
+            ".001"
+          ],
+          [
+            "Need satisfaction",
+            "−0.073",
+            "0.009",
+            "1694.8",
+            "[−0.090, −0.056]",
+            "< .001",
+            "< .001",
+            "5196.2",
+            "5177.8",
+            "5218.6",
+            "5228.2",
+            "28.44",
+            "5",
+            "< .001"
+          ],
+          [
+            "Positive affect",
+            "−0.057",
+            "0.011",
+            "1708.2",
+            "[−0.078, −0.035]",
+            "< .001",
+            "< .001",
+            "5999.3",
+            "5880.5",
+            "6021.8",
+            "5931",
+            "128.8",
+            "5",
+            "< .001"
+          ],
+          [
+            "Negative affect",
+            "0.046",
+            "0.01",
+            "1708.4",
+            "[0.026, 0.066]",
+            "< .001",
+            "< .001",
+            "5687.7",
+            "5661.2",
+            "5710.2",
+            "5711.7",
+            "36.49",
+            "5",
+            "< .001"
+          ]
+        ],
+        "note": "Note. FDR p values use one BH adjustment across the five linear time trends. Likelihood-ratio comparisons use maximum likelihood. Negative B indicates a decrease across the seven diary days."
+      }
+    ]
+  },
+  {
+    "label": "Table S3b",
+    "title": "Adjacent-Day Contrasts for the Five Core Study Variables",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Variable",
+          "Contrast",
+          "B",
+          "SE",
+          "df",
+          "95% CI",
+          "p",
+          "FDR p (30 contrasts)",
+          "Observations / participants"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Day 2 - Day 1",
+            "0.073",
+            "0.076",
+            "1695.2",
+            "[−0.077, 0.223]",
+            ".340",
+            ".492",
+            "2004 / 311"
+          ],
+          [
+            "Positive affect",
+            "Day 3 - Day 2",
+            "−0.049",
+            "0.076",
+            "1694.6",
+            "[−0.199, 0.100]",
+            ".518",
+            ".622",
+            "2004 / 311"
+          ],
+          [
+            "Positive affect",
+            "Day 4 - Day 3",
+            "−0.039",
+            "0.077",
+            "1697.7",
+            "[−0.190, 0.111]",
+            ".608",
+            ".702",
+            "2004 / 311"
+          ],
+          [
+            "Positive affect",
+            "Day 5 - Day 4",
+            "0.471",
+            "0.077",
+            "1697.3",
+            "[0.320, 0.622]",
+            "< .001",
+            "< .001",
+            "2004 / 311"
+          ],
+          [
+            "Positive affect",
+            "Day 6 - Day 5",
+            "−0.724",
+            "0.077",
+            "1697.4",
+            "[−0.875, −0.572]",
+            "< .001",
+            "< .001",
+            "2004 / 311"
+          ],
+          [
+            "Positive affect",
+            "Day 7 - Day 6",
+            "−0.214",
+            "0.080",
+            "1702.3",
+            "[−0.371, −0.057]",
+            ".008",
+            ".019",
+            "2004 / 311"
+          ],
+          [
+            "Negative affect",
+            "Day 2 - Day 1",
+            "−0.194",
+            "0.072",
+            "1695.9",
+            "[−0.336, −0.053]",
+            ".007",
+            ".019",
+            "2005 / 311"
+          ],
+          [
+            "Negative affect",
+            "Day 3 - Day 2",
+            "0.067",
+            "0.072",
+            "1695.1",
+            "[−0.074, 0.208]",
+            ".351",
+            ".492",
+            "2005 / 311"
+          ],
+          [
+            "Negative affect",
+            "Day 4 - Day 3",
+            "0.214",
+            "0.072",
+            "1698.0",
+            "[0.072, 0.356]",
+            ".003",
+            ".012",
+            "2005 / 311"
+          ],
+          [
+            "Negative affect",
+            "Day 5 - Day 4",
+            "−0.226",
+            "0.073",
+            "1697.8",
+            "[−0.368, −0.083]",
+            ".002",
+            ".010",
+            "2005 / 311"
+          ],
+          [
+            "Negative affect",
+            "Day 6 - Day 5",
+            "0.195",
+            "0.073",
+            "1697.7",
+            "[0.053, 0.338]",
+            ".007",
+            ".019",
+            "2005 / 311"
+          ],
+          [
+            "Negative affect",
+            "Day 7 - Day 6",
+            "0.227",
+            "0.075",
+            "1702.6",
+            "[0.079, 0.375]",
+            ".003",
+            ".012",
+            "2005 / 311"
+          ],
+          [
+            "Hope",
+            "Day 2 - Day 1",
+            "−0.073",
+            "0.080",
+            "1687.2",
+            "[−0.230, 0.084]",
+            ".361",
+            ".492",
+            "2001 / 311"
+          ],
+          [
+            "Hope",
+            "Day 3 - Day 2",
+            "−0.034",
+            "0.080",
+            "1686.9",
+            "[−0.191, 0.123]",
+            ".670",
+            ".741",
+            "2001 / 311"
+          ],
+          [
+            "Hope",
+            "Day 4 - Day 3",
+            "−0.024",
+            "0.081",
+            "1688.0",
+            "[−0.182, 0.134]",
+            ".769",
+            ".795",
+            "2001 / 311"
+          ],
+          [
+            "Hope",
+            "Day 5 - Day 4",
+            "−0.032",
+            "0.081",
+            "1687.8",
+            "[−0.190, 0.126]",
+            ".691",
+            ".741",
+            "2001 / 311"
+          ],
+          [
+            "Hope",
+            "Day 6 - Day 5",
+            "−0.207",
+            "0.081",
+            "1688.3",
+            "[−0.366, −0.047]",
+            ".011",
+            ".026",
+            "2001 / 311"
+          ],
+          [
+            "Hope",
+            "Day 7 - Day 6",
+            "−0.291",
+            "0.084",
+            "1689.7",
+            "[−0.456, −0.126]",
+            "< .001",
+            ".003",
+            "2001 / 311"
+          ],
+          [
+            "Academic stress",
+            "Day 2 - Day 1",
+            "−0.085",
+            "0.117",
+            "1694.0",
+            "[−0.314, 0.144]",
+            ".466",
+            ".608",
+            "2006 / 311"
+          ],
+          [
+            "Academic stress",
+            "Day 3 - Day 2",
+            "0.076",
+            "0.117",
+            "1693.5",
+            "[−0.152, 0.305]",
+            ".513",
+            ".622",
+            "2006 / 311"
+          ],
+          [
+            "Academic stress",
+            "Day 4 - Day 3",
+            "−0.007",
+            "0.117",
+            "1695.3",
+            "[−0.237, 0.223]",
+            ".954",
+            ".954",
+            "2006 / 311"
+          ],
+          [
+            "Academic stress",
+            "Day 5 - Day 4",
+            "0.209",
+            "0.118",
+            "1695.1",
+            "[−0.022, 0.440]",
+            ".076",
+            ".151",
+            "2006 / 311"
+          ],
+          [
+            "Academic stress",
+            "Day 6 - Day 5",
+            "0.444",
+            "0.118",
+            "1695.1",
+            "[0.213, 0.676]",
+            "< .001",
+            ".001",
+            "2006 / 311"
+          ],
+          [
+            "Academic stress",
+            "Day 7 - Day 6",
+            "−0.184",
+            "0.122",
+            "1697.9",
+            "[−0.423, 0.056]",
+            ".133",
+            ".234",
+            "2006 / 311"
+          ],
+          [
+            "Need satisfaction",
+            "Day 2 - Day 1",
+            "−0.100",
+            "0.062",
+            "1683.4",
+            "[−0.222, 0.022]",
+            ".109",
+            ".205",
+            "1995 / 311"
+          ],
+          [
+            "Need satisfaction",
+            "Day 3 - Day 2",
+            "−0.057",
+            "0.062",
+            "1682.9",
+            "[−0.179, 0.065]",
+            ".358",
+            ".492",
+            "1995 / 311"
+          ],
+          [
+            "Need satisfaction",
+            "Day 4 - Day 3",
+            "−0.064",
+            "0.063",
+            "1684.9",
+            "[−0.187, 0.059]",
+            ".307",
+            ".492",
+            "1995 / 311"
+          ],
+          [
+            "Need satisfaction",
+            "Day 5 - Day 4",
+            "0.142",
+            "0.063",
+            "1684.8",
+            "[0.019, 0.265]",
+            ".024",
+            ".051",
+            "1995 / 311"
+          ],
+          [
+            "Need satisfaction",
+            "Day 6 - Day 5",
+            "−0.287",
+            "0.063",
+            "1685.8",
+            "[−0.412, −0.163]",
+            "< .001",
+            "< .001",
+            "1995 / 311"
+          ],
+          [
+            "Need satisfaction",
+            "Day 7 - Day 6",
+            "−0.185",
+            "0.066",
+            "1689.3",
+            "[−0.314, −0.056]",
+            ".005",
+            ".017",
+            "1995 / 311"
+          ]
+        ],
+        "note": "Note. B is the estimated mean difference for the later day minus the preceding day from a categorical-Day random-intercept model. Positive values indicate an increase. The 30 contrasts are exploratory; FDR p values use one BH adjustment across all five variables and six adjacent-day contrasts. Models use all available observations for each variable."
+      }
+    ]
+  },
+  {
+    "label": "Table S4",
+    "title": "Complete Primary Mixed-Model Coefficients for Positive and Negative Affect",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Outcome",
+          "Term",
+          "B",
+          "SE",
+          "df",
+          "95% CI",
+          "p",
+          "FDR p (six focal effects)",
+          "Observations / participants",
+          "Convergence"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Intercept",
+            "1.642",
+            "0.219",
+            "312.7",
+            "[1.211, 2.072]",
+            "< .001",
+            "",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Positive affect",
+            "Day (centered at Day 4)",
+            "0.017",
+            "0.009",
+            "1675.6",
+            "[−0.001, 0.035]",
+            ".059",
+            "",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Positive affect",
+            "Hope (within person)",
+            "0.224",
+            "0.025",
+            "172.4",
+            "[0.174, 0.274]",
+            "< .001",
+            "< .001",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.153",
+            "0.017",
+            "210.2",
+            "[−0.186, −0.121]",
+            "< .001",
+            "< .001",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.425",
+            "0.034",
+            "379.1",
+            "[0.357, 0.492]",
+            "< .001",
+            "< .001",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Positive affect",
+            "Hope (between person)",
+            "0.072",
+            "0.034",
+            "309.8",
+            "[0.006, 0.139]",
+            ".033",
+            "",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Positive affect",
+            "Academic stress (between person)",
+            "−0.106",
+            "0.02",
+            "312.9",
+            "[−0.144, −0.067]",
+            "< .001",
+            "",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Positive affect",
+            "Need satisfaction (between person)",
+            "0.547",
+            "0.061",
+            "309.6",
+            "[0.427, 0.667]",
+            "< .001",
+            "",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Negative affect",
+            "Intercept",
+            "3.51",
+            "0.281",
+            "310.9",
+            "[2.956, 4.064]",
+            "< .001",
+            "",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Negative affect",
+            "Day (centered at Day 4)",
+            "−0.001",
+            "0.009",
+            "1669.6",
+            "[−0.019, 0.016]",
+            ".875",
+            "",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Negative affect",
+            "Hope (within person)",
+            "−0.189",
+            "0.032",
+            "299.2",
+            "[−0.252, −0.127]",
+            "< .001",
+            "< .001",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Negative affect",
+            "Academic stress (within person)",
+            "0.145",
+            "0.018",
+            "259.5",
+            "[0.111, 0.180]",
+            "< .001",
+            "< .001",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Negative affect",
+            "Need satisfaction (within person)",
+            "−0.178",
+            "0.036",
+            "361.9",
+            "[−0.249, −0.106]",
+            "< .001",
+            "< .001",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Negative affect",
+            "Hope (between person)",
+            "−0.074",
+            "0.043",
+            "309.1",
+            "[−0.160, 0.011]",
+            ".089",
+            "",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Negative affect",
+            "Academic stress (between person)",
+            "0.125",
+            "0.025",
+            "311.1",
+            "[0.074, 0.175]",
+            "< .001",
+            "",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Negative affect",
+            "Need satisfaction (between person)",
+            "−0.227",
+            "0.079",
+            "308.9",
+            "[−0.382, −0.072]",
+            ".004",
+            "",
+            "1990 / 311",
+            "Converged; non-singular"
+          ]
+        ],
+        "note": "Note. FDR p values are shown only for the six focal within-person associations designated as primary analyses; intercepts and adjustment variables are excluded from that family."
+      }
+    ]
+  },
+  {
+    "label": "Table S5",
+    "title": "Standardized Effects, Explained Variance, and Variance Components",
+    "panels": [
+      {
+        "title": "A. Standardized within-person effects",
+        "headers": [
+          "Outcome",
+          "Term",
+          "B",
+          "Standardized beta",
+          "Beta 95% CI",
+          "Marginal R²",
+          "Conditional R²",
+          "Random/residual SD",
+          "Variance"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Hope (within person)",
+            "0.224",
+            "0.229",
+            "[0.178, 0.280]",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.153",
+            "−0.224",
+            "[−0.271, −0.176]",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.425",
+            "0.340",
+            "[0.286, 0.394]",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Negative affect",
+            "Hope (within person)",
+            "−0.189",
+            "−0.212",
+            "[−0.282, −0.142]",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Negative affect",
+            "Academic stress (within person)",
+            "0.145",
+            "0.232",
+            "[0.177, 0.287]",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Negative affect",
+            "Need satisfaction (within person)",
+            "−0.178",
+            "−0.155",
+            "[−0.218, −0.093]",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "B. Model-explained variance",
+        "headers": [
+          "Outcome",
+          "Term",
+          "B",
+          "Standardized beta",
+          "Beta 95% CI",
+          "Marginal R²",
+          "Conditional R²",
+          "Random/residual SD",
+          "Variance"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Model R²",
+            "",
+            "",
+            "",
+            ".489",
+            ".633",
+            "",
+            ""
+          ],
+          [
+            "Negative affect",
+            "Model R²",
+            "",
+            "",
+            "",
+            ".254",
+            ".594",
+            "",
+            ""
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "C. Random-effect and residual SDs",
+        "headers": [
+          "Outcome",
+          "Term",
+          "B",
+          "Standardized beta",
+          "Beta 95% CI",
+          "Marginal R²",
+          "Conditional R²",
+          "Random/residual SD",
+          "Variance"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Random intercept SD",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.451",
+            "0.203"
+          ],
+          [
+            "Positive affect",
+            "Hope random-slope SD",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.112",
+            "0.012"
+          ],
+          [
+            "Positive affect",
+            "Academic stress random-slope SD",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.104",
+            "0.011"
+          ],
+          [
+            "Positive affect",
+            "Need-satisfaction random-slope SD",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.229",
+            "0.053"
+          ],
+          [
+            "Positive affect",
+            "Residual SD",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.72",
+            "0.518"
+          ],
+          [
+            "Negative affect",
+            "Random intercept SD",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.632",
+            "0.399"
+          ],
+          [
+            "Negative affect",
+            "Hope random-slope SD",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.287",
+            "0.083"
+          ],
+          [
+            "Negative affect",
+            "Academic stress random-slope SD",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.129",
+            "0.017"
+          ],
+          [
+            "Negative affect",
+            "Need-satisfaction random-slope SD",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.283",
+            "0.08"
+          ],
+          [
+            "Negative affect",
+            "Residual SD",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.691",
+            "0.478"
+          ]
+        ],
+        "note": "Note. Standardized effects use within-person predictor and outcome SDs. Random-effect and residual entries report both SD and variance."
+      }
+    ]
+  },
+  {
+    "label": "Table S6",
+    "title": "Primary-Model Robustness Analyses",
+    "panels": [
+      {
+        "title": "A. Random-effects structure",
+        "headers": [
+          "Sample",
+          "Specification",
+          "Outcome",
+          "Term",
+          "B",
+          "95% CI",
+          "Percent change",
+          "Observations / participants",
+          "Status"
+        ],
+        "rows": [
+          [
+            "Primary sample",
+            "Three uncorrelated random slopes (primary)",
+            "Positive affect",
+            "Hope (within person)",
+            "0.224",
+            "[0.174, 0.274]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Three uncorrelated random slopes (primary)",
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.153",
+            "[−0.186, −0.121]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Three uncorrelated random slopes (primary)",
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.425",
+            "[0.357, 0.492]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Random intercept only",
+            "Positive affect",
+            "Hope (within person)",
+            "0.222",
+            "[0.177, 0.266]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Random intercept only",
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.147",
+            "[−0.175, −0.118]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Random intercept only",
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.432",
+            "[0.374, 0.490]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Random intercept + Hope slope",
+            "Positive affect",
+            "Hope (within person)",
+            "0.227",
+            "[0.177, 0.276]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Random intercept + Hope slope",
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.144",
+            "[−0.173, −0.116]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Random intercept + Hope slope",
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.43",
+            "[0.371, 0.488]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Three uncorrelated random slopes (primary)",
+            "Negative affect",
+            "Hope (within person)",
+            "−0.189",
+            "[−0.252, −0.127]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Three uncorrelated random slopes (primary)",
+            "Negative affect",
+            "Academic stress (within person)",
+            "0.145",
+            "[0.111, 0.180]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Three uncorrelated random slopes (primary)",
+            "Negative affect",
+            "Need satisfaction (within person)",
+            "−0.178",
+            "[−0.249, −0.106]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Random intercept only",
+            "Negative affect",
+            "Hope (within person)",
+            "−0.194",
+            "[−0.241, −0.147]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Random intercept only",
+            "Negative affect",
+            "Academic stress (within person)",
+            "0.137",
+            "[0.107, 0.166]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Random intercept only",
+            "Negative affect",
+            "Need satisfaction (within person)",
+            "−0.128",
+            "[−0.188, −0.067]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Random intercept + Hope slope",
+            "Negative affect",
+            "Hope (within person)",
+            "−0.209",
+            "[−0.271, −0.146]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Random intercept + Hope slope",
+            "Negative affect",
+            "Academic stress (within person)",
+            "0.14",
+            "[0.111, 0.169]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Random intercept + Hope slope",
+            "Negative affect",
+            "Need satisfaction (within person)",
+            "−0.122",
+            "[−0.182, −0.063]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "B. Analysis samples",
+        "headers": [
+          "Sample",
+          "Specification",
+          "Outcome",
+          "Term",
+          "B",
+          "95% CI",
+          "Percent change",
+          "Observations / participants",
+          "Status"
+        ],
+        "rows": [
+          [
+            "Full sample",
+            "All uncorrelated slopes",
+            "Positive affect",
+            "Hope (within person)",
+            "0.226",
+            "[0.176, 0.276]",
+            "",
+            "2041 / 356",
+            "Non-singular"
+          ],
+          [
+            "Full sample",
+            "All uncorrelated slopes",
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.151",
+            "[−0.183, −0.119]",
+            "",
+            "2041 / 356",
+            "Non-singular"
+          ],
+          [
+            "Full sample",
+            "All uncorrelated slopes",
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.427",
+            "[0.360, 0.494]",
+            "",
+            "2041 / 356",
+            "Non-singular"
+          ],
+          [
+            "Full sample",
+            "All uncorrelated slopes",
+            "Negative affect",
+            "Hope (within person)",
+            "−0.191",
+            "[−0.254, −0.128]",
+            "",
+            "2041 / 356",
+            "Non-singular"
+          ],
+          [
+            "Full sample",
+            "All uncorrelated slopes",
+            "Negative affect",
+            "Academic stress (within person)",
+            "0.141",
+            "[0.107, 0.176]",
+            "",
+            "2041 / 356",
+            "Non-singular"
+          ],
+          [
+            "Full sample",
+            "All uncorrelated slopes",
+            "Negative affect",
+            "Need satisfaction (within person)",
+            "−0.184",
+            "[−0.256, −0.112]",
+            "",
+            "2041 / 356",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "All uncorrelated slopes",
+            "Positive affect",
+            "Hope (within person)",
+            "0.224",
+            "[0.174, 0.274]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "All uncorrelated slopes",
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.153",
+            "[−0.186, −0.121]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "All uncorrelated slopes",
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.425",
+            "[0.357, 0.492]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "All uncorrelated slopes",
+            "Negative affect",
+            "Hope (within person)",
+            "−0.189",
+            "[−0.252, −0.127]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "All uncorrelated slopes",
+            "Negative affect",
+            "Academic stress (within person)",
+            "0.145",
+            "[0.111, 0.180]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "All uncorrelated slopes",
+            "Negative affect",
+            "Need satisfaction (within person)",
+            "−0.178",
+            "[−0.249, −0.106]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "All uncorrelated slopes",
+            "Positive affect",
+            "Hope (within person)",
+            "0.247",
+            "[0.189, 0.306]",
+            "",
+            "1344 / 192",
+            "Singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "All uncorrelated slopes",
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.164",
+            "[−0.206, −0.123]",
+            "",
+            "1344 / 192",
+            "Singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "All uncorrelated slopes",
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.432",
+            "[0.352, 0.513]",
+            "",
+            "1344 / 192",
+            "Singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "Random intercept only",
+            "Positive affect",
+            "Hope (within person)",
+            "0.248",
+            "[0.191, 0.305]",
+            "",
+            "1344 / 192",
+            "Non-singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "Random intercept only",
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.148",
+            "[−0.182, −0.113]",
+            "",
+            "1344 / 192",
+            "Non-singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "Random intercept only",
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.455",
+            "[0.383, 0.527]",
+            "",
+            "1344 / 192",
+            "Non-singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "Random intercept and Hope slope",
+            "Positive affect",
+            "Hope (within person)",
+            "0.25",
+            "[0.191, 0.309]",
+            "",
+            "1344 / 192",
+            "Non-singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "Random intercept and Hope slope",
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.148",
+            "[−0.183, −0.113]",
+            "",
+            "1344 / 192",
+            "Non-singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "Random intercept and Hope slope",
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.454",
+            "[0.381, 0.526]",
+            "",
+            "1344 / 192",
+            "Non-singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "All uncorrelated slopes",
+            "Negative affect",
+            "Hope (within person)",
+            "−0.202",
+            "[−0.281, −0.123]",
+            "",
+            "1344 / 192",
+            "Non-singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "All uncorrelated slopes",
+            "Negative affect",
+            "Academic stress (within person)",
+            "0.155",
+            "[0.113, 0.198]",
+            "",
+            "1344 / 192",
+            "Non-singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "All uncorrelated slopes",
+            "Negative affect",
+            "Need satisfaction (within person)",
+            "−0.215",
+            "[−0.301, −0.128]",
+            "",
+            "1344 / 192",
+            "Non-singular"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "C. Categorical Day",
+        "headers": [
+          "Sample",
+          "Specification",
+          "Outcome",
+          "Term",
+          "B",
+          "95% CI",
+          "Percent change",
+          "Observations / participants",
+          "Status"
+        ],
+        "rows": [
+          [
+            "Primary sample",
+            "Categorical Day",
+            "Positive affect",
+            "Hope (within person)",
+            "0.221",
+            "[0.172, 0.271]",
+            "1.2%",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Primary sample",
+            "Categorical Day",
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.154",
+            "[−0.186, −0.122]",
+            "0.6%",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Primary sample",
+            "Categorical Day",
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.392",
+            "[0.326, 0.457]",
+            "7.8%",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Primary sample",
+            "Categorical Day",
+            "Negative affect",
+            "Hope (within person)",
+            "−0.185",
+            "[−0.247, −0.122]",
+            "2.4%",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Primary sample",
+            "Categorical Day",
+            "Negative affect",
+            "Academic stress (within person)",
+            "0.148",
+            "[0.114, 0.183]",
+            "2.0%",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Primary sample",
+            "Categorical Day",
+            "Negative affect",
+            "Need satisfaction (within person)",
+            "−0.173",
+            "[−0.244, −0.101]",
+            "2.8%",
+            "1990 / 311",
+            "Converged; non-singular"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "D. Class fixed effects",
+        "headers": [
+          "Sample",
+          "Specification",
+          "Outcome",
+          "Term",
+          "B",
+          "95% CI",
+          "Percent change",
+          "Observations / participants",
+          "Status"
+        ],
+        "rows": [
+          [
+            "Primary sample",
+            "Class fixed effects for six classes (five indicators)",
+            "Positive affect",
+            "Hope (within person)",
+            "0.224",
+            "[0.174, 0.274]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Class fixed effects for six classes (five indicators)",
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.153",
+            "[−0.186, −0.121]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Class fixed effects for six classes (five indicators)",
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.425",
+            "[0.357, 0.492]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Class fixed effects for six classes (five indicators)",
+            "Negative affect",
+            "Hope (within person)",
+            "−0.189",
+            "[−0.252, −0.127]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Class fixed effects for six classes (five indicators)",
+            "Negative affect",
+            "Academic stress (within person)",
+            "0.145",
+            "[0.111, 0.180]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ],
+          [
+            "Primary sample",
+            "Class fixed effects for six classes (five indicators)",
+            "Negative affect",
+            "Need satisfaction (within person)",
+            "−0.178",
+            "[−0.249, −0.106]",
+            "",
+            "1990 / 311",
+            "Non-singular"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "E. Delete five most influential participants",
+        "headers": [
+          "Sample",
+          "Specification",
+          "Outcome",
+          "Term",
+          "B",
+          "95% CI",
+          "Percent change",
+          "Observations / participants",
+          "Status"
+        ],
+        "rows": [
+          [
+            "Primary sample",
+            "Cluster-deletion DFBETA ranking",
+            "Positive affect",
+            "Hope (within person)",
+            "0.194",
+            "[0.148, 0.240]",
+            "13.2%",
+            "Model-specific / 306",
+            "All focal CIs exclude zero"
+          ],
+          [
+            "Primary sample",
+            "Cluster-deletion DFBETA ranking",
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.158",
+            "[−0.190, −0.126]",
+            "3.2%",
+            "Model-specific / 306",
+            "All focal CIs exclude zero"
+          ],
+          [
+            "Primary sample",
+            "Cluster-deletion DFBETA ranking",
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.457",
+            "[0.393, 0.520]",
+            "7.5%",
+            "Model-specific / 306",
+            "All focal CIs exclude zero"
+          ],
+          [
+            "Primary sample",
+            "Cluster-deletion DFBETA ranking",
+            "Negative affect",
+            "Hope (within person)",
+            "−0.186",
+            "[−0.247, −0.124]",
+            "1.7%",
+            "Model-specific / 306",
+            "All focal CIs exclude zero"
+          ],
+          [
+            "Primary sample",
+            "Cluster-deletion DFBETA ranking",
+            "Negative affect",
+            "Academic stress (within person)",
+            "0.145",
+            "[0.113, 0.178]",
+            "0.2%",
+            "Model-specific / 306",
+            "All focal CIs exclude zero"
+          ],
+          [
+            "Primary sample",
+            "Cluster-deletion DFBETA ranking",
+            "Negative affect",
+            "Need satisfaction (within person)",
+            "−0.2",
+            "[−0.269, −0.131]",
+            "12.6%",
+            "Model-specific / 306",
+            "All focal CIs exclude zero"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "F. AR(1) residuals",
+        "headers": [
+          "Outcome",
+          "Predictor",
+          "B [95% CI]",
+          "AR(1) φ",
+          "Change",
+          "FDR p"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Hope",
+            "0.223 [0.173, 0.274]",
+            "0.132",
+            "0.2%",
+            "< .001"
+          ],
+          [
+            "Positive affect",
+            "Academic stress",
+            "−0.155 [−0.188, −0.123]",
+            "0.132",
+            "1.3%",
+            "< .001"
+          ],
+          [
+            "Positive affect",
+            "Need satisfaction",
+            "0.426 [0.358, 0.493]",
+            "0.132",
+            "0.3%",
+            "< .001"
+          ],
+          [
+            "Negative affect",
+            "Hope",
+            "−0.187 [−0.249, −0.124]",
+            "0.189",
+            "1.4%",
+            "< .001"
+          ],
+          [
+            "Negative affect",
+            "Academic stress",
+            "0.144 [0.109, 0.178]",
+            "0.189",
+            "1.0%",
+            "< .001"
+          ],
+          [
+            "Negative affect",
+            "Need satisfaction",
+            "−0.192 [−0.263, −0.122]",
+            "0.189",
+            "8.3%",
+            "< .001"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "G. Classroom-by-day fixed effects",
+        "headers": [
+          "Outcome",
+          "Predictor",
+          "B [95% CI]",
+          "AR(1) φ",
+          "Change",
+          "FDR p"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Hope",
+            "0.218 [0.169, 0.267]",
+            "—",
+            "2.5%",
+            "< .001"
+          ],
+          [
+            "Positive affect",
+            "Academic stress",
+            "−0.148 [−0.179, −0.116]",
+            "—",
+            "3.7%",
+            "< .001"
+          ],
+          [
+            "Positive affect",
+            "Need satisfaction",
+            "0.388 [0.323, 0.453]",
+            "—",
+            "8.5%",
+            "< .001"
+          ],
+          [
+            "Negative affect",
+            "Hope",
+            "−0.177 [−0.239, −0.115]",
+            "—",
+            "6.5%",
+            "< .001"
+          ],
+          [
+            "Negative affect",
+            "Academic stress",
+            "0.141 [0.106, 0.176]",
+            "—",
+            "2.8%",
+            "< .001"
+          ],
+          [
+            "Negative affect",
+            "Need satisfaction",
+            "−0.172 [−0.244, −0.101]",
+            "—",
+            "3.1%",
+            "< .001"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "H. AR(1) + classroom-by-day fixed effects",
+        "headers": [
+          "Outcome",
+          "Predictor",
+          "B [95% CI]",
+          "AR(1) φ",
+          "Change",
+          "FDR p"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Hope",
+            "0.220 [0.171, 0.269]",
+            "0.158",
+            "1.8%",
+            "< .001"
+          ],
+          [
+            "Positive affect",
+            "Academic stress",
+            "−0.149 [−0.180, −0.117]",
+            "0.158",
+            "2.9%",
+            "< .001"
+          ],
+          [
+            "Positive affect",
+            "Need satisfaction",
+            "0.388 [0.323, 0.453]",
+            "0.158",
+            "8.6%",
+            "< .001"
+          ],
+          [
+            "Negative affect",
+            "Hope",
+            "−0.175 [−0.237, −0.114]",
+            "0.185",
+            "7.4%",
+            "< .001"
+          ],
+          [
+            "Negative affect",
+            "Academic stress",
+            "0.139 [0.105, 0.174]",
+            "0.185",
+            "4.1%",
+            "< .001"
+          ],
+          [
+            "Negative affect",
+            "Need satisfaction",
+            "−0.186 [−0.257, −0.115]",
+            "0.185",
+            "4.6%",
+            "< .001"
+          ]
+        ],
+        "note": "Note. Change is the absolute percentage difference from the primary coefficient. FDR adjustment is within each new six-coefficient specification. All three specifications use 311 adolescents. The classroom-by-day factors represent 42 observed combinations. An em dash denotes no AR(1) term.  Only the six focal within-person coefficients are compared. The complete-seven-day positive-affect all-slope model was singular, so two non-singular simpler random-effects specifications are also shown. With only six classes, the class sensitivity model uses five class indicators as fixed effects rather than estimating a class-level random-effect distribution. This adjustment does not estimate between-class variance. Aggregate coefficients are reported without class mappings. In the influential-participant analysis, observation counts differ by outcome because different participants were removed."
+      }
+    ]
+  },
+  {
+    "label": "Table S6b",
+    "title": "Participant-Cluster Jackknife Inference for the Primary Models",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Outcome",
+          "Term",
+          "B",
+          "Model SE",
+          "Model 95% CI",
+          "Cluster-jackknife SE",
+          "Cluster-jackknife 95% CI",
+          "p",
+          "FDR p",
+          "Successful / failed refits",
+          "Singular refits",
+          "Observations / participants"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Hope (within person)",
+            "0.224",
+            "0.025",
+            "[0.174, 0.274]",
+            "0.030",
+            "[0.165, 0.283]",
+            "< .001",
+            "< .001",
+            "311 / 0",
+            "0",
+            "1990 / 311"
+          ],
+          [
+            "Positive affect",
+            "Academic stress (within person)",
+            "−0.153",
+            "0.017",
+            "[−0.186, −0.121]",
+            "0.019",
+            "[−0.190, −0.117]",
+            "< .001",
+            "< .001",
+            "311 / 0",
+            "0",
+            "1990 / 311"
+          ],
+          [
+            "Positive affect",
+            "Need satisfaction (within person)",
+            "0.425",
+            "0.034",
+            "[0.357, 0.492]",
+            "0.040",
+            "[0.345, 0.504]",
+            "< .001",
+            "< .001",
+            "311 / 0",
+            "0",
+            "1990 / 311"
+          ],
+          [
+            "Negative affect",
+            "Hope (within person)",
+            "−0.189",
+            "0.032",
+            "[−0.252, −0.127]",
+            "0.034",
+            "[−0.256, −0.122]",
+            "< .001",
+            "< .001",
+            "311 / 0",
+            "0",
+            "1990 / 311"
+          ],
+          [
+            "Negative affect",
+            "Academic stress (within person)",
+            "0.145",
+            "0.018",
+            "[0.111, 0.180]",
+            "0.018",
+            "[0.110, 0.180]",
+            "< .001",
+            "< .001",
+            "311 / 0",
+            "0",
+            "1990 / 311"
+          ],
+          [
+            "Negative affect",
+            "Need satisfaction (within person)",
+            "−0.178",
+            "0.036",
+            "[−0.249, −0.106]",
+            "0.038",
+            "[−0.253, −0.103]",
+            "< .001",
+            "< .001",
+            "311 / 0",
+            "0",
+            "1990 / 311"
+          ]
+        ],
+        "note": "Note. Cluster-jackknife standard errors and t-based 95% confidence intervals were calculated from 311 leave-one-participant-out refits per outcome. FDR p values use one BH adjustment across the six focal coefficients."
+      }
+    ]
+  },
+  {
+    "label": "Table S7",
+    "title": "Missingness-Mechanism Diagnostic Models",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Model",
+          "Predictor",
+          "OR",
+          "95% CI",
+          "p",
+          "Observations / participants",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Categorical Day model",
+            "Intercept",
+            "22.091",
+            "[0.008, 58629.588]",
+            ".442",
+            "2177 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Categorical Day model",
+            "Day 2 vs Day 1",
+            "0.529",
+            "[0.249, 1.125]",
+            ".098",
+            "2177 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Categorical Day model",
+            "Day 3 vs Day 1",
+            "1",
+            "[0.519, 1.927]",
+            "1.000",
+            "2177 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Categorical Day model",
+            "Day 4 vs Day 1",
+            "0.836",
+            "[0.424, 1.648]",
+            ".604",
+            "2177 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Categorical Day model",
+            "Day 5 vs Day 1",
+            "1.114",
+            "[0.585, 2.120]",
+            ".743",
+            "2177 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Categorical Day model",
+            "Day 6 vs Day 1",
+            "1.803",
+            "[0.989, 3.288]",
+            ".054",
+            "2177 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Categorical Day model",
+            "Day 7 vs Day 1",
+            "3.842",
+            "[2.187, 6.749]",
+            "< .001",
+            "2177 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Categorical Day model",
+            "Gender (female = 1)",
+            "0.715",
+            "[0.412, 1.241]",
+            ".233",
+            "2177 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Categorical Day model",
+            "Age",
+            "0.685",
+            "[0.419, 1.122]",
+            ".133",
+            "2177 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Prior-state-adjusted model",
+            "Intercept",
+            "27.402",
+            "[0.009, 80463.601]",
+            ".416",
+            "1745 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Prior-state-adjusted model",
+            "Day (centered)",
+            "1.448",
+            "[1.286, 1.630]",
+            "< .001",
+            "1745 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Prior-state-adjusted model",
+            "Gender (female = 1)",
+            "0.819",
+            "[0.467, 1.436]",
+            ".486",
+            "1745 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Prior-state-adjusted model",
+            "Age",
+            "0.723",
+            "[0.442, 1.183]",
+            ".196",
+            "1745 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Prior-state-adjusted model",
+            "Prior-day PA",
+            "0.91",
+            "[0.737, 1.123]",
+            ".378",
+            "1745 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Prior-state-adjusted model",
+            "Prior-day NA",
+            "0.898",
+            "[0.731, 1.103]",
+            ".305",
+            "1745 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Prior-state-adjusted model",
+            "Prior-day Hope",
+            "0.963",
+            "[0.836, 1.108]",
+            ".596",
+            "1745 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ],
+          [
+            "Prior-state-adjusted model",
+            "Prior-day Academic stress",
+            "0.958",
+            "[0.864, 1.062]",
+            ".417",
+            "1745 / 311",
+            "Models assume missingness is ignorable conditional on included information (MAR)."
+          ]
+        ],
+        "note": "Note. The binary outcome is whether the day's core variables were incomplete. These diagnostics do not prove MCAR; mixed-model inference relies on MAR conditional on included information. Age was entered uncentered, so the intercepts are not interpretable."
+      }
+    ]
+  },
+  {
+    "label": "Table S8",
+    "title": "Same-Day Statistical Indirect Associations Through Need Satisfaction",
+    "panels": [
+      {
+        "title": "A. Restricted random-effects model, 32,000 retained draws",
+        "headers": [
+          "Predictor",
+          "Affect outcome",
+          "Fixed a [95% CrI]",
+          "Fixed b [95% CrI]",
+          "Fixed a × b [95% CrI]",
+          "Slope cov. σ_ab [95% CrI]",
+          "Average indirect [95% CrI]"
+        ],
+        "rows": [
+          [
+            "Hope",
+            "Positive affect",
+            "0.362 [0.321, 0.403]",
+            "0.424 [0.355, 0.491]",
+            "0.153 [0.124, 0.185]",
+            "0.003 [−0.012, 0.020]",
+            "0.15651 [0.12436, 0.19170]"
+          ],
+          [
+            "Hope",
+            "Negative affect",
+            "0.363 [0.322, 0.405]",
+            "−0.174 [−0.246, −0.102]",
+            "−0.063 [−0.092, −0.036]",
+            "−0.015 [−0.033, 0.001]",
+            "−0.07835 [−0.11190, −0.04782]"
+          ],
+          [
+            "Academic stress",
+            "Positive affect",
+            "−0.102 [−0.128, −0.076]",
+            "0.424 [0.355, 0.491]",
+            "−0.043 [−0.057, −0.031]",
+            "0.001 [−0.009, 0.010]",
+            "−0.04242 [−0.05910, −0.02703]"
+          ],
+          [
+            "Academic stress",
+            "Negative affect",
+            "−0.103 [−0.129, −0.076]",
+            "−0.174 [−0.246, −0.102]",
+            "0.018 [0.010, 0.027]",
+            "−0.004 [−0.016, 0.005]",
+            "0.01324 [0.00006, 0.02678]"
+          ]
+        ],
+        "note": "Note. Entries are unstandardized posterior medians [equal-tailed 95% CrIs]. Each model used 1,990 observations from 311 adolescents. Fixed a links the daily predictor to need satisfaction and fixed b links need satisfaction to affect. At each draw, the average indirect association equals a × b + σab, where σab is the covariance of the two participant-specific slopes. Medians of the components need not sum to the median of the draw-wise sum. Slope correlation medians [95% CrIs] were .095 [−.354, .490] for hope and .043 [−.510, .592] for stress with positive affect, and −.364 [−.713, .022] and −.225 [−.712, .281], respectively, with negative affect. The fixed direct paths to positive affect were 0.221 [0.172, 0.272] for hope and −0.153 [−0.187, −0.120] for stress. The corresponding direct paths to negative affect were −0.180 [−0.243, −0.116] and 0.148 [0.113, 0.183]. Maximum R-hat was 1.0009 for both fits. Minimum bulk/tail ESS was 3,616/4,761 for positive affect and 4,742/6,868 for negative affect. Minimum E-BFMI was .643 and .660, respectively. Neither fit had divergences or treedepth hits."
+      },
+      {
+        "title": "B. Participant-cluster bootstrap of OLS products (earlier comparison)",
+        "headers": [
+          "Predictor",
+          "Affect outcome",
+          "OLS a",
+          "OLS b",
+          "Product [95% CI]",
+          "FDR p"
+        ],
+        "rows": [
+          [
+            "Hope",
+            "Positive affect",
+            "0.3578",
+            "0.4335",
+            "0.1551 [0.1187, 0.1923]",
+            "< .001"
+          ],
+          [
+            "Hope",
+            "Negative affect",
+            "0.3574",
+            "−0.1285",
+            "−0.0459 [−0.0854, −0.0102]",
+            ".012"
+          ],
+          [
+            "Academic stress",
+            "Positive affect",
+            "−0.1123",
+            "0.4335",
+            "−0.0487 [−0.0637, −0.0343]",
+            "< .001"
+          ],
+          [
+            "",
+            "Negative affect",
+            "−0.1124",
+            "−0.1285",
+            "0.0144 [0.0034, 0.0263]",
+            ".012"
+          ]
+        ],
+        "note": "Note. Panel B uses percentile intervals from 5,000 successful participant bootstrap resamples for each path and BH correction across four tests. These models describe statistical indirect associations from concurrent daily reports. The primary same-day regression coefficients are in main-text Table 3."
+      },
+      {
+        "title": "C. Sensitivity of the average indirect association to the random-effects covariance specification",
+        "headers": [
+          "Predictor",
+          "Affect outcome",
+          "Restricted, 8,000 draws",
+          "Restricted, 32,000 draws",
+          "Full, 8,000 draws"
+        ],
+        "rows": [
+          [
+            "Hope",
+            "Positive affect",
+            "0.15610 [0.12406, 0.19196]",
+            "0.15651 [0.12436, 0.19170]",
+            "0.15878 [0.12406, 0.19832]"
+          ],
+          [
+            "Hope",
+            "Negative affect",
+            "−0.07868 [−0.11217, −0.04717]",
+            "−0.07835 [−0.11190, −0.04782]",
+            "−0.07612 [−0.11184, −0.04411]"
+          ],
+          [
+            "Academic stress",
+            "Positive affect",
+            "−0.04249 [−0.05822, −0.02681]",
+            "−0.04242 [−0.05910, −0.02703]",
+            "−0.04399 [−0.06149, −0.02822]"
+          ],
+          [
+            "Academic stress",
+            "Negative affect",
+            "0.01322 [−0.00032, 0.02659]",
+            "0.01324 [0.00006, 0.02678]",
+            "0.01466 [0.00185, 0.02750]"
+          ]
+        ],
+        "note": "Note. The restricted model allows the two a slopes and the b slope to covary. The full model allows all seven participant-level random effects to covary. Both fix the residual correlation between the two equations at zero. The full positive-affect fit met the diagnostic criteria (maximum R-hat = 1.007, minimum bulk ESS = 430). The full negative-affect fit did not (maximum R-hat = 1.045, minimum bulk ESS = 100). Neither full fit had divergences or treedepth hits. In the restricted model, the H3b lower bound changed from −0.000315 to 0.000063 with increased sampling. Its Monte Carlo standard error in the longer run was 0.000123. The posterior proportion above zero was .9755. The lower limit in the longer run was smaller than its Monte Carlo standard error, so H3b remains statistically fragile."
+      }
+    ]
+  },
+  {
+    "label": "Table S9",
+    "title": "Exploratory Hope × Academic Stress, Hope × Gender, and Lagged Analyses",
+    "panels": [
+      {
+        "title": "A. Hope × Academic Stress",
+        "headers": [
+          "Sample",
+          "Model",
+          "Outcome",
+          "Term",
+          "B",
+          "95% CI",
+          "p",
+          "FDR p",
+          "N obs / participants",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Full sample",
+            "Random intercept + Hope slope",
+            "Positive affect",
+            "Hope × Academic Stress",
+            "−0.021",
+            "[−0.043, 0.002]",
+            ".077",
+            ".153",
+            "2041 / 356",
+            "Exploratory"
+          ],
+          [
+            "Full sample",
+            "Random intercept + Hope slope",
+            "Negative affect",
+            "Hope × Academic Stress",
+            "0.011",
+            "[−0.015, 0.037]",
+            ".406",
+            ".406",
+            "2041 / 356",
+            "Exploratory"
+          ],
+          [
+            "Primary sample",
+            "Random intercept + Hope slope",
+            "Positive affect",
+            "Hope × Academic Stress",
+            "−0.021",
+            "[−0.044, 0.002]",
+            ".071",
+            ".141",
+            "1990 / 311",
+            "Exploratory"
+          ],
+          [
+            "Primary sample",
+            "Random intercept + Hope slope",
+            "Negative affect",
+            "Hope × Academic Stress",
+            "0.011",
+            "[−0.015, 0.036]",
+            ".424",
+            ".424",
+            "1990 / 311",
+            "Exploratory"
+          ],
+          [
+            "Complete 7-day sample",
+            "Random intercept + Hope slope",
+            "Positive affect",
+            "Hope × Academic Stress",
+            "−0.025",
+            "[−0.053, 0.002]",
+            ".072",
+            ".144",
+            "1344 / 192",
+            "Exploratory"
+          ],
+          [
+            "Complete 7-day sample",
+            "Random intercept + Hope slope",
+            "Negative affect",
+            "Hope × Academic Stress",
+            "−0.001",
+            "[−0.035, 0.033]",
+            ".956",
+            ".956",
+            "1344 / 192",
+            "Exploratory"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "B. Hope × Gender",
+        "headers": [
+          "Sample",
+          "Model",
+          "Outcome",
+          "Term",
+          "B",
+          "95% CI",
+          "p",
+          "FDR p",
+          "N obs / participants",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Full sample",
+            "Random intercept + Hope slope",
+            "Positive affect",
+            "Hope × Gender",
+            "−0.037",
+            "[−0.146, 0.071]",
+            ".495",
+            ".495",
+            "2037 / 352",
+            "Exploratory"
+          ],
+          [
+            "Full sample",
+            "Random intercept + Hope slope",
+            "Negative affect",
+            "Hope × Gender",
+            "−0.15",
+            "[−0.301, 0.001]",
+            ".052",
+            ".104",
+            "2037 / 352",
+            "Exploratory"
+          ],
+          [
+            "Primary sample",
+            "Random intercept + Hope slope",
+            "Positive affect",
+            "Hope × Gender",
+            "−0.031",
+            "[−0.140, 0.078]",
+            ".571",
+            ".571",
+            "1990 / 311",
+            "Exploratory"
+          ],
+          [
+            "Primary sample",
+            "Random intercept + Hope slope",
+            "Negative affect",
+            "Hope × Gender",
+            "−0.155",
+            "[−0.306, −0.003]",
+            ".045",
+            ".090",
+            "1990 / 311",
+            "Exploratory"
+          ],
+          [
+            "Complete 7-day sample",
+            "Random intercept + Hope slope",
+            "Positive affect",
+            "Hope × Gender",
+            "−0.102",
+            "[−0.228, 0.025]",
+            ".110",
+            ".110",
+            "1344 / 192",
+            "Exploratory"
+          ],
+          [
+            "Complete 7-day sample",
+            "Random intercept + Hope slope",
+            "Negative affect",
+            "Hope × Gender",
+            "−0.24",
+            "[−0.439, −0.040]",
+            ".019",
+            ".039",
+            "1344 / 192",
+            "Exploratory"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "C. Lagged associations",
+        "headers": [
+          "Sample",
+          "Model",
+          "Outcome",
+          "Term",
+          "B",
+          "95% CI",
+          "p",
+          "FDR p",
+          "N obs / participants",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Full sample",
+            "Prior-day model",
+            "Positive affect",
+            "Prior-day Hope (within person)",
+            "−0.14",
+            "[−0.203, −0.076]",
+            "< .001",
+            "< .001",
+            "1620 / 312",
+            "Exploratory"
+          ],
+          [
+            "Full sample",
+            "Prior-day model",
+            "Positive affect",
+            "Prior-day Academic stress (within person)",
+            "0.066",
+            "[0.022, 0.110]",
+            ".003",
+            ".003",
+            "1620 / 312",
+            "Exploratory"
+          ],
+          [
+            "Full sample",
+            "Prior-day model adjusted for current-day states",
+            "Positive affect",
+            "Prior-day Hope (within person)",
+            "−0.038",
+            "[−0.089, 0.012]",
+            ".137",
+            ".137",
+            "1606 / 311",
+            "Exploratory"
+          ],
+          [
+            "Full sample",
+            "Prior-day model adjusted for current-day states",
+            "Positive affect",
+            "Prior-day Academic stress (within person)",
+            "0.033",
+            "[−0.002, 0.067]",
+            ".066",
+            ".088",
+            "1606 / 311",
+            "Exploratory"
+          ],
+          [
+            "Full sample",
+            "Prior-day model",
+            "Negative affect",
+            "Prior-day Hope (within person)",
+            "0.086",
+            "[0.030, 0.142]",
+            ".003",
+            ".003",
+            "1623 / 312",
+            "Exploratory"
+          ],
+          [
+            "Full sample",
+            "Prior-day model",
+            "Negative affect",
+            "Prior-day Academic stress (within person)",
+            "−0.067",
+            "[−0.107, −0.027]",
+            ".001",
+            ".002",
+            "1623 / 312",
+            "Exploratory"
+          ],
+          [
+            "Full sample",
+            "Prior-day model adjusted for current-day states",
+            "Negative affect",
+            "Prior-day Hope (within person)",
+            "0.052",
+            "[0.001, 0.103]",
+            ".046",
+            ".088",
+            "1608 / 311",
+            "Exploratory"
+          ],
+          [
+            "Full sample",
+            "Prior-day model adjusted for current-day states",
+            "Negative affect",
+            "Prior-day Academic stress (within person)",
+            "−0.049",
+            "[−0.085, −0.013]",
+            ".008",
+            ".031",
+            "1608 / 311",
+            "Exploratory"
+          ],
+          [
+            "Primary sample",
+            "Prior-day model",
+            "Positive affect",
+            "Prior-day Hope (within person)",
+            "−0.137",
+            "[−0.201, −0.073]",
+            "< .001",
+            "< .001",
+            "1619 / 311",
+            "Exploratory"
+          ],
+          [
+            "Primary sample",
+            "Prior-day model",
+            "Positive affect",
+            "Prior-day Academic stress (within person)",
+            "0.063",
+            "[0.019, 0.107]",
+            ".005",
+            ".005",
+            "1619 / 311",
+            "Exploratory"
+          ],
+          [
+            "Primary sample",
+            "Prior-day model adjusted for current-day states",
+            "Positive affect",
+            "Prior-day Hope (within person)",
+            "−0.038",
+            "[−0.089, 0.012]",
+            ".137",
+            ".137",
+            "1606 / 311",
+            "Exploratory"
+          ],
+          [
+            "Primary sample",
+            "Prior-day model adjusted for current-day states",
+            "Positive affect",
+            "Prior-day Academic stress (within person)",
+            "0.033",
+            "[−0.002, 0.067]",
+            ".066",
+            ".088",
+            "1606 / 311",
+            "Exploratory"
+          ],
+          [
+            "Primary sample",
+            "Prior-day model",
+            "Negative affect",
+            "Prior-day Hope (within person)",
+            "0.086",
+            "[0.030, 0.142]",
+            ".003",
+            ".004",
+            "1622 / 311",
+            "Exploratory"
+          ],
+          [
+            "Primary sample",
+            "Prior-day model",
+            "Negative affect",
+            "Prior-day Academic stress (within person)",
+            "−0.065",
+            "[−0.105, −0.025]",
+            ".002",
+            ".003",
+            "1622 / 311",
+            "Exploratory"
+          ],
+          [
+            "Primary sample",
+            "Prior-day model adjusted for current-day states",
+            "Negative affect",
+            "Prior-day Hope (within person)",
+            "0.052",
+            "[0.001, 0.103]",
+            ".046",
+            ".088",
+            "1608 / 311",
+            "Exploratory"
+          ],
+          [
+            "Primary sample",
+            "Prior-day model adjusted for current-day states",
+            "Negative affect",
+            "Prior-day Academic stress (within person)",
+            "−0.049",
+            "[−0.085, −0.013]",
+            ".008",
+            ".031",
+            "1608 / 311",
+            "Exploratory"
+          ],
+          [
+            "Complete 7-day sample",
+            "Prior-day model",
+            "Positive affect",
+            "Prior-day Hope (within person)",
+            "−0.083",
+            "[−0.164, −0.002]",
+            ".044",
+            ".081",
+            "1152 / 192",
+            "Exploratory"
+          ],
+          [
+            "Complete 7-day sample",
+            "Prior-day model",
+            "Positive affect",
+            "Prior-day Academic stress (within person)",
+            "0.053",
+            "[−0.002, 0.108]",
+            ".061",
+            ".081",
+            "1152 / 192",
+            "Exploratory"
+          ],
+          [
+            "Complete 7-day sample",
+            "Prior-day model adjusted for current-day states",
+            "Positive affect",
+            "Prior-day Hope (within person)",
+            "−0.015",
+            "[−0.077, 0.048]",
+            ".642",
+            ".642",
+            "1152 / 192",
+            "Exploratory"
+          ],
+          [
+            "Complete 7-day sample",
+            "Prior-day model adjusted for current-day states",
+            "Positive affect",
+            "Prior-day Academic stress (within person)",
+            "0.025",
+            "[−0.018, 0.068]",
+            ".259",
+            ".346",
+            "1152 / 192",
+            "Exploratory"
+          ],
+          [
+            "Complete 7-day sample",
+            "Prior-day model",
+            "Negative affect",
+            "Prior-day Hope (within person)",
+            "0.094",
+            "[0.023, 0.166]",
+            ".010",
+            ".040",
+            "1152 / 192",
+            "Exploratory"
+          ],
+          [
+            "Complete 7-day sample",
+            "Prior-day model",
+            "Negative affect",
+            "Prior-day Academic stress (within person)",
+            "−0.038",
+            "[−0.089, 0.012]",
+            ".136",
+            ".136",
+            "1152 / 192",
+            "Exploratory"
+          ],
+          [
+            "Complete 7-day sample",
+            "Prior-day model adjusted for current-day states",
+            "Negative affect",
+            "Prior-day Hope (within person)",
+            "0.059",
+            "[−0.004, 0.121]",
+            ".065",
+            ".259",
+            "1152 / 192",
+            "Exploratory"
+          ],
+          [
+            "Complete 7-day sample",
+            "Prior-day model adjusted for current-day states",
+            "Negative affect",
+            "Prior-day Academic stress (within person)",
+            "−0.027",
+            "[−0.071, 0.018]",
+            ".238",
+            ".346",
+            "1152 / 192",
+            "Exploratory"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "D. Gender-interaction simulation",
+        "headers": [
+          "Sample",
+          "Model",
+          "Outcome",
+          "Term",
+          "B",
+          "95% CI",
+          "p",
+          "FDR p",
+          "N obs / participants",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Primary sample",
+            "500 parametric simulations",
+            "Negative affect",
+            "Detection rate under observed-effect simulation",
+            "−0.155",
+            "[−0.306, −0.003]",
+            ".045",
+            "",
+            "500 successful simulations",
+            "Descriptive detectability simulation, not retrospective validation; detection rate = .510, 95% CI [.465, .555]."
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "E. Exploratory equivalence tests of the hope × academic stress interaction",
+        "headers": [
+          "Outcome",
+          "Standardized β [90% CI]",
+          "Equivalence bounds",
+          "TOST p",
+          "Interval within bounds"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "−0.028 [−0.053, −0.003]",
+            "−.05, .05",
+            ".077",
+            "No"
+          ],
+          [
+            "Negative affect",
+            "0.015 [−0.016, 0.047]",
+            "−.05, .05",
+            ".035",
+            "Yes"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "F. Conditional hope slopes from the exploratory hope × gender models",
+        "headers": [
+          "Sample",
+          "Outcome",
+          "N boys / girls",
+          "B boys (SE)",
+          "B girls (SE)",
+          "Interaction [95% CI]",
+          "FDR p"
+        ],
+        "rows": [
+          [
+            "Primary",
+            "PA",
+            "56 / 255",
+            "0.252 (0.051)",
+            "0.221 (0.027)",
+            "−0.031 [−0.140, 0.078]",
+            ".571"
+          ],
+          [
+            "Primary",
+            "NA",
+            "56 / 255",
+            "−0.081 (0.071)",
+            "−0.236 (0.034)",
+            "−0.155 [−0.306, −0.003]",
+            ".090"
+          ],
+          [
+            "Full",
+            "PA",
+            "70 / 282",
+            "0.259 (0.051)",
+            "0.222 (0.027)",
+            "−0.037 [−0.146, 0.071]",
+            ".495"
+          ],
+          [
+            "Full",
+            "NA",
+            "70 / 282",
+            "−0.089 (0.071)",
+            "−0.239 (0.034)",
+            "−0.150 [−0.301, 0.001]",
+            ".104"
+          ],
+          [
+            "Complete seven-day",
+            "PA",
+            "33 / 159",
+            "0.331 (0.058)",
+            "0.230 (0.032)",
+            "−0.102 [−0.228, 0.025]",
+            ".110"
+          ],
+          [
+            "Complete seven-day",
+            "NA",
+            "33 / 159",
+            "−0.021 (0.095)",
+            "−0.260 (0.043)",
+            "−0.240 [−0.439, −0.040]",
+            ".039"
+          ]
+        ],
+        "note": "Note. The interaction FDR adjustment is within each sample across the two affect outcomes. PA = positive affect. NA = negative affect.  All analyses in this table are exploratory. For Panel E, the negative end of the positive-affect 90% interval crossed −.05. For positive affect, a negative interaction coefficient indicates a steeper negative stress–affect association at higher hope. The gender estimates varied by completion threshold and may be affected by differential exclusion by gender. Gender moderation and lagged associations were exploratory. The Hope × Academic Stress and Hope × Gender models included a random intercept and a random Hope slope; gender was coded female = 1, so a negative Hope × Gender coefficient indicates a more negative hope–affect association for girls. Prior-day models included diary day, prior-day within-person hope and academic stress, the prior-day outcome, and participant means of hope and academic stress; the current-day-adjusted models additionally included current-day within-person hope, academic stress, and need satisfaction and the participant mean of need satisfaction. Lagged models included a random intercept only, and prior-day values were defined only for consecutive days. FDR p values are adjusted within each sample and specification (two terms for each interaction family; four prior-day terms for each lagged specification)."
+      }
+    ]
+  },
+  {
+    "label": "Table S10",
+    "title": "Complete Exploratory Negative-Affect Three-Way Interaction Model",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Term",
+          "B",
+          "SE",
+          "df",
+          "95% CI",
+          "p",
+          "FDR p (PA/NA triple terms)",
+          "Observations / participants",
+          "Random-effects structure",
+          "Status"
+        ],
+        "rows": [
+          [
+            "Intercept",
+            "3.508",
+            "0.281",
+            "311.2",
+            "[2.955, 4.061]",
+            "< .001",
+            "",
+            "1990 / 311",
+            "Random intercept + uncorrelated Hope, Academic stress, and Need slopes",
+            "Converged; non-singular"
+          ],
+          [
+            "Day (centered at Day 4)",
+            "−0.004",
+            "0.009",
+            "1672.8",
+            "[−0.022, 0.014]",
+            ".660",
+            "",
+            "1990 / 311",
+            "Random intercept + uncorrelated Hope, Academic stress, and Need slopes",
+            "Converged; non-singular"
+          ],
+          [
+            "Hope (within person)",
+            "−0.198",
+            "0.032",
+            "306.3",
+            "[−0.261, −0.136]",
+            "< .001",
+            "",
+            "1990 / 311",
+            "Random intercept + uncorrelated Hope, Academic stress, and Need slopes",
+            "Converged; non-singular"
+          ],
+          [
+            "Academic stress (within person)",
+            "0.157",
+            "0.018",
+            "272.4",
+            "[0.121, 0.192]",
+            "< .001",
+            "",
+            "1990 / 311",
+            "Random intercept + uncorrelated Hope, Academic stress, and Need slopes",
+            "Converged; non-singular"
+          ],
+          [
+            "Need satisfaction (within person)",
+            "−0.183",
+            "0.036",
+            "354.3",
+            "[−0.253, −0.113]",
+            "< .001",
+            "",
+            "1990 / 311",
+            "Random intercept + uncorrelated Hope, Academic stress, and Need slopes",
+            "Converged; non-singular"
+          ],
+          [
+            "Hope (between person)",
+            "−0.073",
+            "0.043",
+            "309.9",
+            "[−0.158, 0.013]",
+            ".095",
+            "",
+            "1990 / 311",
+            "Random intercept + uncorrelated Hope, Academic stress, and Need slopes",
+            "Converged; non-singular"
+          ],
+          [
+            "Academic stress (between person)",
+            "0.117",
+            "0.025",
+            "312.9",
+            "[0.067, 0.167]",
+            "< .001",
+            "",
+            "1990 / 311",
+            "Random intercept + uncorrelated Hope, Academic stress, and Need slopes",
+            "Converged; non-singular"
+          ],
+          [
+            "Need satisfaction (between person)",
+            "−0.225",
+            "0.078",
+            "309.4",
+            "[−0.380, −0.071]",
+            ".004",
+            "",
+            "1990 / 311",
+            "Random intercept + uncorrelated Hope, Academic stress, and Need slopes",
+            "Converged; non-singular"
+          ],
+          [
+            "Hope × Academic Stress",
+            "0.025",
+            "0.019",
+            "1446.2",
+            "[−0.013, 0.064]",
+            ".193",
+            "",
+            "1990 / 311",
+            "Random intercept + uncorrelated Hope, Academic stress, and Need slopes",
+            "Converged; non-singular"
+          ],
+          [
+            "Hope × Need satisfaction",
+            "0.14",
+            "0.026",
+            "1450.8",
+            "[0.089, 0.191]",
+            "< .001",
+            "",
+            "1990 / 311",
+            "Random intercept + uncorrelated Hope, Academic stress, and Need slopes",
+            "Converged; non-singular"
+          ],
+          [
+            "Academic Stress × Need satisfaction",
+            "0.014",
+            "0.024",
+            "1328.6",
+            "[−0.033, 0.061]",
+            ".563",
+            "",
+            "1990 / 311",
+            "Random intercept + uncorrelated Hope, Academic stress, and Need slopes",
+            "Converged; non-singular"
+          ],
+          [
+            "Hope × Academic Stress × Need satisfaction",
+            "−0.029",
+            "0.01",
+            "371.8",
+            "[−0.049, −0.008]",
+            ".006",
+            ".013",
+            "1990 / 311",
+            "Random intercept + uncorrelated Hope, Academic stress, and Need slopes",
+            "Converged; non-singular"
+          ]
+        ],
+        "note": "Note. The model uses a random intercept and mutually uncorrelated Hope, Academic Stress, and Need Satisfaction random slopes. The PA and NA three-way terms form the FDR family."
+      }
+    ]
+  },
+  {
+    "label": "Table S11",
+    "title": "Conditional Hope Slopes From the Negative-Affect Three-Way Model",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Academic stress condition",
+          "Need condition",
+          "Academic stress value",
+          "Need value",
+          "Hope simple slope B",
+          "SE",
+          "95% CI",
+          "p",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "High (+1 SD)",
+            "High (+1 SD)",
+            "1.298",
+            "0.71",
+            "−0.092",
+            "0.05",
+            "[−0.190, 0.006]",
+            ".065",
+            "Exploratory continuous-value probe; not an observed student subgroup."
+          ],
+          [
+            "High (+1 SD)",
+            "Low (−1 SD)",
+            "1.298",
+            "−0.71",
+            "−0.239",
+            "0.041",
+            "[−0.319, −0.158]",
+            "< .001",
+            "Exploratory continuous-value probe; not an observed student subgroup."
+          ],
+          [
+            "High (+1 SD)",
+            "Mean",
+            "1.298",
+            "0",
+            "−0.165",
+            "0.041",
+            "[−0.246, −0.085]",
+            "< .001",
+            "Exploratory continuous-value probe; not an observed student subgroup."
+          ],
+          [
+            "Low (−1 SD)",
+            "High (+1 SD)",
+            "−1.298",
+            "0.71",
+            "−0.105",
+            "0.043",
+            "[−0.189, −0.021]",
+            ".014",
+            "Exploratory continuous-value probe; not an observed student subgroup."
+          ],
+          [
+            "Low (−1 SD)",
+            "Low (−1 SD)",
+            "−1.298",
+            "−0.71",
+            "−0.357",
+            "0.048",
+            "[−0.451, −0.263]",
+            "< .001",
+            "Exploratory continuous-value probe; not an observed student subgroup."
+          ],
+          [
+            "Low (−1 SD)",
+            "Mean",
+            "−1.298",
+            "0",
+            "−0.231",
+            "0.04",
+            "[−0.310, −0.152]",
+            "< .001",
+            "Exploratory continuous-value probe; not an observed student subgroup."
+          ],
+          [
+            "Mean",
+            "High (+1 SD)",
+            "0",
+            "0.71",
+            "−0.099",
+            "0.037",
+            "[−0.171, −0.026]",
+            ".008",
+            "Exploratory continuous-value probe; not an observed student subgroup."
+          ],
+          [
+            "Mean",
+            "Low (−1 SD)",
+            "0",
+            "−0.71",
+            "−0.298",
+            "0.036",
+            "[−0.369, −0.227]",
+            "< .001",
+            "Exploratory continuous-value probe; not an observed student subgroup."
+          ],
+          [
+            "Mean",
+            "Mean",
+            "0",
+            "0",
+            "−0.198",
+            "0.032",
+            "[−0.261, −0.136]",
+            "< .001",
+            "Exploratory continuous-value probe; not an observed student subgroup."
+          ]
+        ],
+        "note": "Note. Low and high values are −1 and +1 within-person SD reference values, not student groups. The nine p values are descriptive exploratory probes and are not separate confirmatory tests."
+      }
+    ]
+  },
+  {
+    "label": "Table S12",
+    "title": "Three-Way-Interaction Robustness and Observed-Data Support",
+    "panels": [
+      {
+        "title": "A. Three-way interaction robustness",
+        "headers": [
+          "Sample",
+          "Specification",
+          "Outcome",
+          "Metric",
+          "Value",
+          "95% CI / range",
+          "p",
+          "FDR p",
+          "Observations / participants",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Full sample",
+            "Linear Day",
+            "Positive affect",
+            "Hope × Academic Stress × Need satisfaction",
+            "−0.000",
+            "[−0.018, 0.018]",
+            ".986",
+            ".986",
+            "2041 / 356",
+            "Converged; non-singular"
+          ],
+          [
+            "Full sample",
+            "Linear Day",
+            "Negative affect",
+            "Hope × Academic Stress × Need satisfaction",
+            "−0.029",
+            "[−0.049, −0.008]",
+            ".006",
+            ".013",
+            "2041 / 356",
+            "Converged; non-singular"
+          ],
+          [
+            "Full sample",
+            "Categorical Day",
+            "Positive affect",
+            "Hope × Academic Stress × Need satisfaction",
+            "−0.001",
+            "[−0.019, 0.016]",
+            ".880",
+            ".880",
+            "2041 / 356",
+            "Converged; non-singular"
+          ],
+          [
+            "Full sample",
+            "Categorical Day",
+            "Negative affect",
+            "Hope × Academic Stress × Need satisfaction",
+            "−0.028",
+            "[−0.049, −0.008]",
+            ".007",
+            ".013",
+            "2041 / 356",
+            "Converged; non-singular"
+          ],
+          [
+            "Primary sample",
+            "Linear Day",
+            "Positive affect",
+            "Hope × Academic Stress × Need satisfaction",
+            "0.000",
+            "[−0.018, 0.018]",
+            ".989",
+            ".989",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Primary sample",
+            "Linear Day",
+            "Negative affect",
+            "Hope × Academic Stress × Need satisfaction",
+            "−0.029",
+            "[−0.049, −0.008]",
+            ".006",
+            ".013",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Primary sample",
+            "Categorical Day",
+            "Positive affect",
+            "Hope × Academic Stress × Need satisfaction",
+            "−0.001",
+            "[−0.019, 0.016]",
+            ".900",
+            ".900",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Primary sample",
+            "Categorical Day",
+            "Negative affect",
+            "Hope × Academic Stress × Need satisfaction",
+            "−0.028",
+            "[−0.049, −0.008]",
+            ".007",
+            ".013",
+            "1990 / 311",
+            "Converged; non-singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "Linear Day",
+            "Positive affect",
+            "Hope × Academic Stress × Need satisfaction",
+            "−0.003",
+            "[−0.024, 0.018]",
+            ".783",
+            ".783",
+            "1344 / 192",
+            "Singular fit"
+          ],
+          [
+            "Complete 7-day sample",
+            "Linear Day",
+            "Negative affect",
+            "Hope × Academic Stress × Need satisfaction",
+            "−0.044",
+            "[−0.069, −0.018]",
+            "< .001",
+            ".002",
+            "1344 / 192",
+            "Converged; non-singular"
+          ],
+          [
+            "Complete 7-day sample",
+            "Categorical Day",
+            "Positive affect",
+            "Hope × Academic Stress × Need satisfaction",
+            "−0.004",
+            "[−0.025, 0.016]",
+            ".682",
+            ".682",
+            "1344 / 192",
+            "Singular fit"
+          ],
+          [
+            "Complete 7-day sample",
+            "Categorical Day",
+            "Negative affect",
+            "Hope × Academic Stress × Need satisfaction",
+            "−0.044",
+            "[−0.069, −0.019]",
+            "< .001",
+            ".001",
+            "1344 / 192",
+            "Converged; non-singular"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "B. Probe-value support",
+        "headers": [
+          "Sample",
+          "Specification",
+          "Outcome",
+          "Metric",
+          "Value",
+          "95% CI / range",
+          "p",
+          "FDR p",
+          "Observations / participants",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Primary sample",
+            "Observed distribution",
+            "Negative-affect model",
+            "Academic stress (within person)",
+            "SD = 1.298",
+            "Observed range −7.714 to 7.714; 1st-99th percentile −3.301 to 3.403",
+            "",
+            "",
+            "1990 / 311",
+            "−1 SD and +1 SD both fall inside the observed range: Yes"
+          ],
+          [
+            "Primary sample",
+            "Observed distribution",
+            "Negative-affect model",
+            "Need satisfaction (within person)",
+            "SD = 0.710",
+            "Observed range −3.810 to 3.333; 1st-99th percentile −2.007 to 1.731",
+            "",
+            "",
+            "1990 / 311",
+            "−1 SD and +1 SD both fall inside the observed range: Yes"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "C. Local observation support",
+        "headers": [
+          "Sample",
+          "Specification",
+          "Outcome",
+          "Metric",
+          "% of model observations",
+          "95% CI / range",
+          "Observations / participants",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Primary sample",
+            "High (+1 SD) academic stress; High (+1 SD) need satisfaction",
+            "Negative-affect model",
+            "Rectangular ±0.5 SD neighborhood",
+            "3.2%",
+            "Academic stress 0.649 to 1.947; Need 0.355 to 1.065",
+            "64 / 59",
+            "Rectangular neighborhood centered on each ±1 SD probe point with half-width 0.5 SD on both moderators."
+          ],
+          [
+            "Primary sample",
+            "High (+1 SD) academic stress; Low (−1 SD) need satisfaction",
+            "Negative-affect model",
+            "Rectangular ±0.5 SD neighborhood",
+            "5.7%",
+            "Academic stress 0.649 to 1.947; Need −1.065 to −0.355",
+            "114 / 94",
+            "Rectangular neighborhood centered on each ±1 SD probe point with half-width 0.5 SD on both moderators."
+          ],
+          [
+            "Primary sample",
+            "Low (−1 SD) academic stress; High (+1 SD) need satisfaction",
+            "Negative-affect model",
+            "Rectangular ±0.5 SD neighborhood",
+            "6.4%",
+            "Academic stress −1.947 to −0.649; Need 0.355 to 1.065",
+            "128 / 105",
+            "Rectangular neighborhood centered on each ±1 SD probe point with half-width 0.5 SD on both moderators."
+          ],
+          [
+            "Primary sample",
+            "Low (−1 SD) academic stress; Low (−1 SD) need satisfaction",
+            "Negative-affect model",
+            "Rectangular ±0.5 SD neighborhood",
+            "2.9%",
+            "Academic stress −1.947 to −0.649; Need −1.065 to −0.355",
+            "58 / 54",
+            "Rectangular neighborhood centered on each ±1 SD probe point with half-width 0.5 SD on both moderators."
+          ]
+        ],
+        "note": "Note. BH/FDR is applied jointly to PA and NA three-way terms within each sample and Day specification. Local support uses ±0.5 SD rectangular neighborhoods around the four ±1 SD probe combinations."
+      }
+    ]
+  },
+  {
+    "label": "Table S13",
+    "title": "Within-Person and Between-Person Correlations Among Daily Study Variables",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Variable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "rows": [
+          [
+            "1. Positive affect",
+            "--",
+            "−.451***",
+            ".602***",
+            "−.426***",
+            ".735***"
+          ],
+          [
+            "2. Negative affect",
+            "−.466***",
+            "--",
+            "−.371***",
+            ".369***",
+            "−.437***"
+          ],
+          [
+            "3. Hope",
+            ".474***",
+            "−.349***",
+            "--",
+            "−.168**",
+            ".777***"
+          ],
+          [
+            "4. Academic stress",
+            "−.395***",
+            ".319***",
+            "−.312***",
+            "--",
+            "−.336***"
+          ],
+          [
+            "5. Need satisfaction",
+            ".540***",
+            "−.308***",
+            ".539***",
+            "−.367***",
+            "--"
+          ]
+        ],
+        "note": "Note. Values below the diagonal are repeated-measures within-person correlations based on pair-specific person-mean centering; their p values use df = number of observations - number of participants - 1. Values above the diagonal are Pearson correlations among participant means. Pairwise-complete observations were used. Significance markers use BH-adjusted p values across all 20 correlations. * p < .05. ** p < .01. *** p < .001."
+      }
+    ]
+  },
+  {
+    "label": "Table S14",
+    "title": "Sample Eligibility and Comparisons of Included and Excluded Adolescents",
+    "panels": [
+      {
+        "title": "A. Participant counts by number of core-complete days",
+        "headers": [
+          "Status / days",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "rows": [
+          [
+            "Excluded",
+            "3",
+            "39",
+            "6",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "Included",
+            "—",
+            "—",
+            "—",
+            "6",
+            "9",
+            "33",
+            "71",
+            "192"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "B. Exclusion by reported gender and classroom comparison",
+        "headers": [
+          "Group",
+          "Included",
+          "Excluded",
+          "Total",
+          "Excluded (%)"
+        ],
+        "rows": [
+          [
+            "Girls",
+            "255",
+            "27",
+            "282",
+            "9.6%"
+          ],
+          [
+            "Boys",
+            "56",
+            "15",
+            "71",
+            "21.1%"
+          ],
+          [
+            "Gender missing",
+            "0",
+            "6",
+            "6",
+            "100.0%"
+          ]
+        ],
+        "note": "Note. For reported gender, Fisher exact p = .013, with odds ratio 2.52 for boys versus girls. Classroom comparison used Fisher's test with 100,000 simulations (p = .857). The gender test excludes missing gender."
+      },
+      {
+        "title": "C. Age and scores on the first available core-complete day",
+        "headers": [
+          "Variable",
+          "Excluded mean (n)",
+          "Included mean (n)",
+          "Hedges’ g",
+          "Welch p"
+        ],
+        "rows": [
+          [
+            "Age, years",
+            "15.83 (42)",
+            "15.96 (311)",
+            "−0.288",
+            ".136"
+          ],
+          [
+            "Positive affect",
+            "3.41 (45)",
+            "3.44 (311)",
+            "−0.030",
+            ".872"
+          ],
+          [
+            "Negative affect",
+            "3.16 (45)",
+            "3.04 (311)",
+            "0.104",
+            ".558"
+          ],
+          [
+            "Hope",
+            "4.30 (45)",
+            "4.66 (311)",
+            "−0.235",
+            ".133"
+          ],
+          [
+            "Academic stress",
+            "5.82 (45)",
+            "5.62 (311)",
+            "0.105",
+            ".587"
+          ],
+          [
+            "Need satisfaction",
+            "3.89 (45)",
+            "3.97 (311)",
+            "−0.091",
+            ".589"
+          ]
+        ],
+        "note": "Note. The first available core-complete day can differ across adolescents. Hedges’ g is excluded minus included. The comparisons are descriptive and p values are unadjusted. These checks do not establish the missing-at-random assumption."
+      }
+    ]
+  },
+  {
+    "label": "Table S15",
+    "title": "Day Trends and Same-Day Associations by Calendar Weekend",
+    "panels": [
+      {
+        "title": "A. Linear diary-day trends",
+        "headers": [
+          "Variable",
+          "All days B [95% CI]",
+          "Weekdays only B [95% CI]",
+          "Weekend adjusted B [95% CI]"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "−0.057 [−0.078, −0.035]",
+            "−0.084 [−0.104, −0.064]",
+            "−0.073 [−0.095, −0.052]"
+          ],
+          [
+            "Negative affect",
+            "0.046 [0.026, 0.066]",
+            "0.053 [0.033, 0.073]",
+            "0.048 [0.028, 0.068]"
+          ],
+          [
+            "Hope",
+            "−0.091 [−0.113, −0.070]",
+            "−0.099 [−0.123, −0.076]",
+            "−0.098 [−0.120, −0.076]"
+          ],
+          [
+            "Academic stress",
+            "0.108 [0.077, 0.140]",
+            "0.116 [0.082, 0.149]",
+            "0.116 [0.084, 0.149]"
+          ],
+          [
+            "Need satisfaction",
+            "−0.073 [−0.090, −0.056]",
+            "−0.084 [−0.101, −0.067]",
+            "−0.079 [−0.097, −0.062]"
+          ]
+        ],
+        "note": "Note. All five day coefficients had BH-adjusted p < .001 within each specification. Days 4 and 5 fell on Saturday and Sunday. All seven daily assessments took place at school. The analyses describe change within the observed week."
+      },
+      {
+        "title": "B. Same-day coefficients adjusted for the weekend indicator",
+        "headers": [
+          "Outcome",
+          "Predictor",
+          "B [95% CI]",
+          "Change from primary"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Hope",
+            "0.222 [0.172, 0.273]",
+            "0.7%"
+          ],
+          [
+            "Positive affect",
+            "Academic stress",
+            "−0.149 [−0.181, −0.117]",
+            "2.5%"
+          ],
+          [
+            "Positive affect",
+            "Need satisfaction",
+            "0.411 [0.344, 0.477]",
+            "3.2%"
+          ],
+          [
+            "Negative affect",
+            "Hope",
+            "−0.189 [−0.252, −0.127]",
+            "0.1%"
+          ],
+          [
+            "Negative affect",
+            "Academic stress",
+            "0.146 [0.111, 0.180]",
+            "0.3%"
+          ],
+          [
+            "Negative affect",
+            "Need satisfaction",
+            "−0.180 [−0.252, −0.109]",
+            "1.4%"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "C. Exploratory interactions with the weekend indicator",
+        "headers": [
+          "Outcome",
+          "Predictor × weekend",
+          "B [95% CI]",
+          "FDR p"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Hope",
+            "0.061 [−0.051, 0.172]",
+            ".345"
+          ],
+          [
+            "Positive affect",
+            "Academic stress",
+            "0.056 [−0.011, 0.124]",
+            ".154"
+          ],
+          [
+            "Positive affect",
+            "Need satisfaction",
+            "0.227 [0.094, 0.361]",
+            ".005"
+          ],
+          [
+            "Negative affect",
+            "Hope",
+            "−0.103 [−0.221, 0.016]",
+            ".154"
+          ],
+          [
+            "Negative affect",
+            "Academic stress",
+            "−0.096 [−0.166, −0.025]",
+            ".023"
+          ],
+          [
+            "Negative affect",
+            "Need satisfaction",
+            "0.022 [−0.116, 0.160]",
+            ".757"
+          ]
+        ],
+        "note": "Note. Each interaction estimates the difference between the predictor slopes on Saturday and Sunday and those on the other five diary days. BH correction is across the six interactions. All days were assessed at school."
+      }
+    ]
+  },
+  {
+    "label": "Table S16",
+    "title": "Inclusion Thresholds and Missing-Data Sensitivity Analyses",
+    "panels": [
+      {
+        "title": "A. Minimum number of core-complete days",
+        "headers": [
+          "Days",
+          "Outcome",
+          "N / observations",
+          "Hope B [95% CI]",
+          "Stress B [95% CI]",
+          "Need B [95% CI]",
+          "Max. change"
+        ],
+        "rows": [
+          [
+            "≥ 1",
+            "PA",
+            "356 / 2041",
+            "0.226 [0.176, 0.276]",
+            "−0.151 [−0.183, −0.119]",
+            "0.427 [0.360, 0.494]",
+            "1.4%"
+          ],
+          [
+            "≥ 1",
+            "NA",
+            "356 / 2041",
+            "−0.191 [−0.254, −0.128]",
+            "0.141 [0.107, 0.176]",
+            "−0.184 [−0.256, −0.112]",
+            "3.6%"
+          ],
+          [
+            "≥ 2",
+            "PA",
+            "317 / 2002",
+            "0.226 [0.176, 0.276]",
+            "−0.151 [−0.183, −0.119]",
+            "0.427 [0.360, 0.494]",
+            "1.5%"
+          ],
+          [
+            "≥ 2",
+            "NA",
+            "317 / 2002",
+            "−0.192 [−0.254, −0.129]",
+            "0.142 [0.107, 0.176]",
+            "−0.185 [−0.256, −0.113]",
+            "4.0%"
+          ],
+          [
+            "≥ 3",
+            "PA",
+            "311 / 1990",
+            "0.224 [0.174, 0.274]",
+            "−0.153 [−0.186, −0.121]",
+            "0.425 [0.357, 0.492]",
+            "0.0%"
+          ],
+          [
+            "≥ 3",
+            "NA",
+            "311 / 1990",
+            "−0.189 [−0.252, −0.127]",
+            "0.145 [0.111, 0.180]",
+            "−0.178 [−0.249, −0.106]",
+            "0.0%"
+          ],
+          [
+            "≥ 4",
+            "PA",
+            "305 / 1972",
+            "0.228 [0.178, 0.279]",
+            "−0.151 [−0.184, −0.118]",
+            "0.427 [0.359, 0.494]",
+            "2.0%"
+          ],
+          [
+            "≥ 4",
+            "NA",
+            "305 / 1972",
+            "−0.190 [−0.253, −0.126]",
+            "0.146 [0.112, 0.181]",
+            "−0.177 [−0.249, −0.106]",
+            "0.9%"
+          ],
+          [
+            "≥ 5",
+            "PA",
+            "296 / 1936",
+            "0.222 [0.171, 0.272]",
+            "−0.155 [−0.188, −0.122]",
+            "0.429 [0.361, 0.498]",
+            "1.4%"
+          ],
+          [
+            "≥ 5",
+            "NA",
+            "296 / 1936",
+            "−0.192 [−0.257, −0.128]",
+            "0.151 [0.117, 0.186]",
+            "−0.173 [−0.245, −0.101]",
+            "4.4%"
+          ],
+          [
+            "≥ 6",
+            "PA",
+            "263 / 1771",
+            "0.220 [0.167, 0.272]",
+            "−0.159 [−0.194, −0.124]",
+            "0.436 [0.369, 0.503]",
+            "3.6%"
+          ],
+          [
+            "≥ 6",
+            "NA",
+            "263 / 1771",
+            "−0.191 [−0.258, −0.123]",
+            "0.155 [0.119, 0.191]",
+            "−0.184 [−0.258, −0.110]",
+            "6.9%"
+          ],
+          [
+            "7",
+            "PA†",
+            "192 / 1344",
+            "0.247 [0.189, 0.306]",
+            "−0.164 [−0.206, −0.123]",
+            "0.432 [0.352, 0.513]",
+            "10.5%"
+          ],
+          [
+            "7",
+            "NA",
+            "192 / 1344",
+            "−0.202 [−0.281, −0.123]",
+            "0.155 [0.113, 0.198]",
+            "−0.215 [−0.301, −0.128]",
+            "20.8%"
+          ]
+        ],
+        "note": "Note. The 3-day threshold is the primary analysis. The 7-day threshold is the complete-seven-day sample. † The positive-affect model at that threshold had a singular random-effects fit. Max. change is the largest absolute percentage difference from the primary coefficient within a row."
+      },
+      {
+        "title": "B. Multiple imputation and delta adjustment",
+        "headers": [
+          "Outcome",
+          "Predictor",
+          "MAR B [95% CI]",
+          "δ = 0.25 B [95% CI]",
+          "δ = 0.50 B [95% CI]",
+          "MAR FMI"
+        ],
+        "rows": [
+          [
+            "PA",
+            "Hope",
+            "0.225 [0.178, 0.271]",
+            "0.224 [0.177, 0.271]",
+            "0.223 [0.176, 0.271]",
+            "0.179"
+          ],
+          [
+            "PA",
+            "Academic stress",
+            "−0.138 [−0.167, −0.108]",
+            "−0.138 [−0.168, −0.109]",
+            "−0.139 [−0.169, −0.109]",
+            "0.123"
+          ],
+          [
+            "PA",
+            "Need satisfaction",
+            "0.440 [0.371, 0.509]",
+            "0.441 [0.371, 0.510]",
+            "0.441 [0.371, 0.511]",
+            "0.288"
+          ],
+          [
+            "NA",
+            "Hope",
+            "−0.206 [−0.264, −0.149]",
+            "−0.206 [−0.264, −0.148]",
+            "−0.205 [−0.264, −0.146]",
+            "0.174"
+          ],
+          [
+            "NA",
+            "Academic stress",
+            "0.129 [0.096, 0.162]",
+            "0.129 [0.097, 0.162]",
+            "0.130 [0.097, 0.162]",
+            "0.195"
+          ],
+          [
+            "NA",
+            "Need satisfaction",
+            "−0.169 [−0.240, −0.097]",
+            "−0.170 [−0.242, −0.097]",
+            "−0.171 [−0.246, −0.096]",
+            "0.242"
+          ]
+        ],
+        "note": "Note. Each sensitivity model pooled 20 imputations for 356 adolescents using Rubin's rules. Deltas are within-person SD units applied to imputed outcomes: positive affect shifted downward and negative affect upward. FMI = fraction of missing information."
+      },
+      {
+        "title": "C. Exploratory moderation by the number of core-complete days",
+        "headers": [
+          "Outcome",
+          "Predictor",
+          "Completion interaction B [95% CI]",
+          "FDR p"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Hope",
+            "0.020 [−0.037, 0.077]",
+            ".759"
+          ],
+          [
+            "Positive affect",
+            "Academic stress",
+            "−0.014 [−0.057, 0.028]",
+            ".759"
+          ],
+          [
+            "Positive affect",
+            "Need satisfaction",
+            "0.019 [−0.064, 0.101]",
+            ".787"
+          ],
+          [
+            "Negative affect",
+            "Hope",
+            "0.000 [−0.073, 0.073]",
+            ".996"
+          ],
+          [
+            "Negative affect",
+            "Academic stress",
+            "0.038 [−0.007, 0.084]",
+            ".601"
+          ],
+          [
+            "Negative affect",
+            "Need satisfaction",
+            "−0.037 [−0.125, 0.050]",
+            ".759"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "D. Gaussian imputation draws outside the original scale range",
+        "headers": [
+          "Variable",
+          "Imputed draws",
+          "Outside scale range",
+          "Outside (%)"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "8720",
+            "387",
+            "4.4%"
+          ],
+          [
+            "Negative affect",
+            "8700",
+            "395",
+            "4.5%"
+          ],
+          [
+            "Hope",
+            "8780",
+            "383",
+            "4.4%"
+          ],
+          [
+            "Academic stress",
+            "8700",
+            "349",
+            "4.0%"
+          ],
+          [
+            "Need satisfaction",
+            "8900",
+            "234",
+            "2.6%"
+          ]
+        ],
+        "note": "Note. The range diagnostic is for the Gaussian imputation draws before applying the delta shifts. The simpler imputation random-effects structure and out-of-range draws limit the interpretation of these sensitivity analyses."
+      }
+    ]
+  },
+  {
+    "label": "Table S17",
+    "title": "Need Satisfaction Measurement and Sensitivity Analyses",
+    "panels": [
+      {
+        "title": "A. Two-level confirmatory factor models",
+        "headers": [
+          "Model",
+          "Scaled χ² (df)",
+          "p",
+          "Robust CFI",
+          "Robust TLI",
+          "Robust RMSEA",
+          "SRMR W / B",
+          "BIC"
+        ],
+        "rows": [
+          [
+            "Need items: equal loadings",
+            "35.05 (4)",
+            "< .001",
+            "0.961",
+            "0.942",
+            "0.072",
+            "0.032 / 0.040",
+            "17,728.9"
+          ],
+          [
+            "Separate hope and need (both levels)",
+            "229.20 (52)",
+            "< .001",
+            "0.969",
+            "0.958",
+            "0.050",
+            "0.026 / 0.026",
+            "54,691.3"
+          ],
+          [
+            "One factor within persons",
+            "377.72 (53)",
+            "< .001",
+            "0.942",
+            "0.921",
+            "0.068",
+            "0.050 / 0.026",
+            "54,919.1"
+          ],
+          [
+            "One factor between persons",
+            "256.76 (53)",
+            "< .001",
+            "0.965",
+            "0.952",
+            "0.053",
+            "0.026 / 0.042",
+            "54,724.2"
+          ]
+        ],
+        "note": "Note. Models were fitted by robust maximum likelihood (MLR) on 1,991 records from 311 adolescents. The freely estimated three-item congeneric need-satisfaction model is just-identified (df = 0); constraining loadings to equality within each level (tau-equivalence) was statistically rejected by the scaled chi-square test (scaled χ²[4] = 35.05, p < .001). BIC and scaled Satorra–Bentler likelihood-ratio comparisons apply to the three nine-item models and favored separate hope and need factors over merging factors within persons (scaled Δχ²[1] = 64.51, p < .001) and between persons (scaled Δχ²[1] = 28.53, p < .001)."
+      },
+      {
+        "title": "B. Latent correlations and descriptive HTMT2",
+        "headers": [
+          "Level",
+          "Hope–need latent correlation [95% CI]",
+          "Descriptive HTMT2"
+        ],
+        "rows": [
+          [
+            "Within",
+            "0.712 [0.616, 0.808]",
+            "0.717"
+          ],
+          [
+            "Between",
+            "0.899 [0.852, 0.947]",
+            "0.855"
+          ]
+        ],
+        "note": "Note. HTMT2 uses person-mean-centered items for the within-person summary and person means for the between-person summary. Despite better fit with separate factors, the high between-person latent correlation limits interpretation of the unique between-person associations of hope and need satisfaction."
+      },
+      {
+        "title": "C. Standardized loadings in the two-factor model",
+        "headers": [
+          "Indicator",
+          "Within loading [95% CI]",
+          "Between loading [95% CI]"
+        ],
+        "rows": [
+          [
+            "hope1",
+            "0.684 [0.636, 0.733]",
+            "0.903 [0.855, 0.951]"
+          ],
+          [
+            "hope2",
+            "0.761 [0.721, 0.801]",
+            "0.961 [0.942, 0.981]"
+          ],
+          [
+            "hope3",
+            "0.776 [0.738, 0.813]",
+            "0.977 [0.964, 0.991]"
+          ],
+          [
+            "hope4",
+            "0.670 [0.617, 0.723]",
+            "0.859 [0.816, 0.902]"
+          ],
+          [
+            "hope5",
+            "0.737 [0.693, 0.781]",
+            "0.972 [0.956, 0.988]"
+          ],
+          [
+            "hope6",
+            "0.689 [0.636, 0.742]",
+            "0.873 [0.821, 0.924]"
+          ],
+          [
+            "swb9",
+            "0.637 [0.581, 0.694]",
+            "0.808 [0.741, 0.874]"
+          ],
+          [
+            "swb10",
+            "0.530 [0.460, 0.601]",
+            "0.673 [0.591, 0.755]"
+          ],
+          [
+            "swb11",
+            "0.699 [0.641, 0.756]",
+            "0.948 [0.910, 0.987]"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "D. Hope and academic stress coefficients with the need score omitted",
+        "headers": [
+          "Outcome",
+          "Predictor",
+          "B [95% CI]"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Hope",
+            "0.378 [0.329, 0.426]"
+          ],
+          [
+            "Positive affect",
+            "Academic stress",
+            "−0.188 [−0.222, −0.154]"
+          ],
+          [
+            "Negative affect",
+            "Hope",
+            "−0.261 [−0.320, −0.202]"
+          ],
+          [
+            "Negative affect",
+            "Academic stress",
+            "0.155 [0.120, 0.189]"
+          ]
+        ],
+        "note": ""
+      },
+      {
+        "title": "E. Single need-item models",
+        "headers": [
+          "Outcome",
+          "Need item",
+          "B [95% CI]"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "Autonomy",
+            "0.214 [0.168, 0.260]"
+          ],
+          [
+            "Negative affect",
+            "Autonomy",
+            "−0.035 [−0.082, 0.011]"
+          ],
+          [
+            "Positive affect",
+            "Relatedness",
+            "0.172 [0.124, 0.220]"
+          ],
+          [
+            "Negative affect",
+            "Relatedness",
+            "−0.089 [−0.137, −0.041]"
+          ],
+          [
+            "Positive affect",
+            "Competence",
+            "0.226 [0.171, 0.280]"
+          ],
+          [
+            "Negative affect",
+            "Competence",
+            "−0.107 [−0.160, −0.053]"
+          ]
+        ],
+        "note": "Note. The single-item models are sensitivity checks for the composite. Each item represents one facet. Estimates for these individual indicators cannot establish separate associations for the three need dimensions."
+      }
+    ]
+  },
+  {
+    "label": "Table S18",
+    "title": "Lagged Estimates Under Simulations With No Direct Prior-Day Paths",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Scenario",
+          "Outcome",
+          "Specification",
+          "Term",
+          "Observed B",
+          "Simulated mean [95% range]",
+          "Inside range"
+        ],
+        "rows": [
+          [
+            "Independent",
+            "NA",
+            "Same-day adjusted",
+            "Prior hope",
+            "0.052",
+            "0.011 [−0.035, 0.058]",
+            "Yes"
+          ],
+          [
+            "Independent",
+            "NA",
+            "Same-day adjusted",
+            "Prior stress",
+            "−0.049",
+            "−0.010 [−0.044, 0.023]",
+            "No"
+          ],
+          [
+            "Independent",
+            "NA",
+            "Temporal minimal",
+            "Prior hope",
+            "0.086",
+            "0.080 [0.027, 0.139]",
+            "Yes"
+          ],
+          [
+            "Independent",
+            "NA",
+            "Temporal minimal",
+            "Prior stress",
+            "−0.065",
+            "−0.054 [−0.094, −0.014]",
+            "Yes"
+          ],
+          [
+            "Independent",
+            "PA",
+            "Same-day adjusted",
+            "Prior hope",
+            "−0.038",
+            "−0.014 [−0.064, 0.037]",
+            "Yes"
+          ],
+          [
+            "Independent",
+            "PA",
+            "Same-day adjusted",
+            "Prior stress",
+            "0.033",
+            "0.009 [−0.023, 0.040]",
+            "Yes"
+          ],
+          [
+            "Independent",
+            "PA",
+            "Temporal minimal",
+            "Prior hope",
+            "−0.137",
+            "−0.140 [−0.219, −0.068]",
+            "Yes"
+          ],
+          [
+            "Independent",
+            "PA",
+            "Temporal minimal",
+            "Prior stress",
+            "0.063",
+            "0.077 [0.031, 0.119]",
+            "Yes"
+          ],
+          [
+            "AR(1)",
+            "NA",
+            "Same-day adjusted",
+            "Prior hope",
+            "0.052",
+            "0.065 [0.014, 0.117]",
+            "Yes"
+          ],
+          [
+            "AR(1)",
+            "NA",
+            "Same-day adjusted",
+            "Prior stress",
+            "−0.049",
+            "−0.044 [−0.082, −0.010]",
+            "Yes"
+          ],
+          [
+            "AR(1)",
+            "NA",
+            "Temporal minimal",
+            "Prior hope",
+            "0.086",
+            "0.115 [0.052, 0.180]",
+            "Yes"
+          ],
+          [
+            "AR(1)",
+            "NA",
+            "Temporal minimal",
+            "Prior stress",
+            "−0.065",
+            "−0.076 [−0.122, −0.033]",
+            "Yes"
+          ],
+          [
+            "AR(1)",
+            "PA",
+            "Same-day adjusted",
+            "Prior hope",
+            "−0.038",
+            "−0.059 [−0.116, −0.003]",
+            "Yes"
+          ],
+          [
+            "AR(1)",
+            "PA",
+            "Same-day adjusted",
+            "Prior stress",
+            "0.033",
+            "0.032 [−0.003, 0.063]",
+            "Yes"
+          ],
+          [
+            "AR(1)",
+            "PA",
+            "Temporal minimal",
+            "Prior hope",
+            "−0.137",
+            "−0.153 [−0.227, −0.079]",
+            "Yes"
+          ],
+          [
+            "AR(1)",
+            "PA",
+            "Temporal minimal",
+            "Prior stress",
+            "0.063",
+            "0.082 [0.035, 0.127]",
+            "Yes"
+          ]
+        ],
+        "note": "Note. There were 500 successful replicates per outcome and scenario. Direct prior-day hope/stress paths were zero by design. Under AR(1), φ was 0.186 for predictors and 0.123 and 0.182 for PA and NA residuals, respectively. Seven of eight observed estimates were within the central simulation range in the independent scenario and eight of eight in the AR(1) scenario. The simulations do not isolate a centering effect."
+      }
+    ]
+  },
+  {
+    "label": "Table S19",
+    "title": "Exploratory Reverse Prior-Day Associations",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Sample",
+          "Outcome",
+          "Predictor",
+          "N / observations",
+          "Mixed model B [95% CI]",
+          "Clustered B [95% CI]",
+          "FDR p mixed / clustered"
+        ],
+        "rows": [
+          [
+            "Primary",
+            "Hope",
+            "Prior PA",
+            "311 / 1616",
+            "−0.309 [−0.381, −0.236]",
+            "−0.309 [−0.388, −0.229]",
+            "< .001 / < .001"
+          ],
+          [
+            "Primary",
+            "Hope",
+            "Prior NA",
+            "311 / 1616",
+            "0.115 [0.037, 0.193]",
+            "0.115 [0.029, 0.201]",
+            ".006 / .014"
+          ],
+          [
+            "Primary",
+            "Academic stress",
+            "Prior PA",
+            "311 / 1625",
+            "0.405 [0.302, 0.507]",
+            "0.405 [0.278, 0.532]",
+            "< .001 / < .001"
+          ],
+          [
+            "Primary",
+            "Academic stress",
+            "Prior NA",
+            "311 / 1625",
+            "−0.040 [−0.152, 0.072]",
+            "−0.040 [−0.171, 0.091]",
+            ".482 / .547"
+          ],
+          [
+            "Primary",
+            "Need satisfaction",
+            "Prior PA",
+            "311 / 1607",
+            "−0.225 [−0.281, −0.169]",
+            "−0.225 [−0.291, −0.158]",
+            "< .001 / < .001"
+          ],
+          [
+            "Primary",
+            "Need satisfaction",
+            "Prior NA",
+            "311 / 1607",
+            "0.059 [0.001, 0.118]",
+            "0.059 [−0.008, 0.127]",
+            ".056 / .101"
+          ],
+          [
+            "Full",
+            "Hope",
+            "Prior PA",
+            "312 / 1617",
+            "−0.311 [−0.384, −0.239]",
+            "−0.311 [−0.391, −0.232]",
+            "< .001 / < .001"
+          ],
+          [
+            "Full",
+            "Hope",
+            "Prior NA",
+            "312 / 1617",
+            "0.114 [0.036, 0.192]",
+            "0.114 [0.028, 0.200]",
+            ".006 / .015"
+          ],
+          [
+            "Full",
+            "Academic stress",
+            "Prior PA",
+            "311 / 1625",
+            "0.405 [0.302, 0.507]",
+            "0.405 [0.278, 0.532]",
+            "< .001 / < .001"
+          ],
+          [
+            "Full",
+            "Academic stress",
+            "Prior NA",
+            "311 / 1625",
+            "−0.040 [−0.152, 0.072]",
+            "−0.040 [−0.171, 0.091]",
+            ".482 / .547"
+          ],
+          [
+            "Full",
+            "Need satisfaction",
+            "Prior PA",
+            "312 / 1608",
+            "−0.227 [−0.284, −0.171]",
+            "−0.227 [−0.294, −0.161]",
+            "< .001 / < .001"
+          ],
+          [
+            "Full",
+            "Need satisfaction",
+            "Prior NA",
+            "312 / 1608",
+            "0.058 [0.000, 0.117]",
+            "0.058 [−0.009, 0.126]",
+            ".060 / .107"
+          ],
+          [
+            "Complete seven-day",
+            "Hope",
+            "Prior PA",
+            "192 / 1152",
+            "−0.272 [−0.352, −0.191]",
+            "−0.272 [−0.362, −0.182]",
+            "< .001 / < .001"
+          ],
+          [
+            "Complete seven-day",
+            "Hope",
+            "Prior NA",
+            "192 / 1152",
+            "0.135 [0.048, 0.223]",
+            "0.135 [0.033, 0.237]",
+            ".004 / .014"
+          ],
+          [
+            "Complete seven-day",
+            "Academic stress",
+            "Prior PA",
+            "192 / 1152",
+            "0.372 [0.254, 0.489]",
+            "0.372 [0.222, 0.521]",
+            "< .001 / < .001"
+          ],
+          [
+            "Complete seven-day",
+            "Academic stress",
+            "Prior NA",
+            "192 / 1152",
+            "−0.096 [−0.225, 0.032]",
+            "−0.096 [−0.247, 0.054]",
+            ".141 / .208"
+          ],
+          [
+            "Complete seven-day",
+            "Need satisfaction",
+            "Prior PA",
+            "192 / 1152",
+            "−0.201 [−0.266, −0.137]",
+            "−0.201 [−0.279, −0.124]",
+            "< .001 / < .001"
+          ],
+          [
+            "Complete seven-day",
+            "Need satisfaction",
+            "Prior NA",
+            "192 / 1152",
+            "0.072 [0.004, 0.139]",
+            "0.072 [−0.009, 0.152]",
+            ".045 / .097"
+          ]
+        ],
+        "note": "Note. Models condition on the prior-day value of each outcome, diary day, and person means of affect. The mixed-model random intercept variance was at the boundary. Clustered intervals use participant-clustered standard errors from the same fixed-effects equations. BH adjustment is across six estimates per sample for each inferential approach. Results are exploratory."
+      }
+    ]
+  }
+]

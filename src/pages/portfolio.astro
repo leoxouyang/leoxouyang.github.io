@@ -1,31 +1,41 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import { hopeDiary } from "../data/hopeDiary";
+import mainTables from "../data/hope-diary-main.json";
+import ResearchTable from "../components/ResearchTable.astro";
 import { site } from "../site";
 
 const { name, email } = site;
 
 const case1Figures = [
   {
-    title: "Study framework",
-    src: "/images/research/daily-hope/model-overview.webp",
-    width: 1504,
-    height: 995,
-    alt: "Study framework showing the primary same-day associations and secondary moderation, indirect-association, and lagged questions examined for hope, exam stress, need satisfaction, and affect.",
+    title: "Figure 1. Same-day models",
+    src: "/images/research/daily-hope/manuscript-figure-1.webp",
+    width: 1375,
+    height: 583,
+    alt: "Analytical framework linking daily hope and academic stress with same-day affect, including indirect associations through need satisfaction.",
     featured: true,
   },
   {
-    title: "Daily trends across the seven-day study",
-    src: "/images/research/daily-hope/daily-trends-primary.webp",
-    width: 2000,
-    height: 1375,
-    alt: "Daily means and 95% confidence intervals for positive affect, negative affect, hope, exam stress, and need satisfaction across the seven-day study.",
+    title: "Figure 2. Within-person associations with positive and negative affect",
+    src: "/images/research/daily-hope/manuscript-figure-2.webp",
+    width: 1265,
+    height: 691,
+    alt: "Standardized coefficients with 95% confidence intervals. Higher daily hope and need satisfaction accompany more positive and less negative affect. Stress shows the reverse pattern.",
   },
   {
-    title: "Primary within-person associations",
-    src: "/images/research/daily-hope/primary-within-person-effects.webp",
-    width: 2000,
-    height: 1125,
-    alt: "Standardized within-person associations of daily hope, exam stress, and need satisfaction with positive and negative affect, with 95% confidence intervals.",
+    title: "Figure 3. Daily means during the week before exams",
+    src: "/images/research/daily-hope/manuscript-figure-3.webp",
+    width: 1875,
+    height: 1335,
+    alt: "Five panels on a common percentage-of-possible-score scale. Across seven days, positive affect, hope and need satisfaction generally decline, while negative affect and academic stress rise.",
+  },
+  {
+    title: "Original study framework",
+    src: "/images/research/daily-hope/model-overview.webp",
+    width: 1504,
+    height: 995,
+    alt: "Original project diagram outlining the same-day, moderation and next-day research questions.",
   },
   {
     title: "Exploratory three-way interaction for negative affect",
@@ -39,13 +49,13 @@ const case1Figures = [
 const cases = [
   {
     label: "Case 1",
-    title:
-      "Case 1: Hope in the Face of Exam Stress: Daily Psychological Resources and Adolescent Well-Being",
+    title: hopeDiary.title,
     subtitle:
       "A 7-day within-person diary study of hope, exam stress, need satisfaction, and same-day affect.",
     context:
       "Adolescents' emotional experiences fluctuate from day to day, especially during a naturally occurring high-stress period. This project examined how daily deviations in hope, exam stress, and brief need satisfaction were associated with same-day positive and negative affect during the week before exams.",
-    status: "In Progress",
+    status: hopeDiary.accepted.en,
+    articleUrl: hopeDiary.abstractUrl,
     role: "Co-Principal Investigator",
     methods: [
       "7-day diary study",
@@ -57,7 +67,7 @@ const cases = [
     overview: [
       "359 participants in the locked source sample",
       "311 participants in the primary analysis sample",
-      "1,989 complete core person-days",
+      "1,990 daily observations in each primary affect model",
       "192-participant complete-week sensitivity sample",
     ],
     questions: [
@@ -94,12 +104,17 @@ const cases = [
         text: "On days when students reported more hope and need satisfaction than usual, they also reported more positive and less negative affect; higher-than-usual stress showed the opposite pattern. These are within-person associations, not causal effects.",
       },
       {
-        title:
-          "The evidence supports an association-focused, not causal, interpretation.",
-        text: "Hope did not show a stable buffering interaction with stress, and adjusted next-day findings were not stable. Same-day indirect associations and the negative-affect three-way interaction remain secondary or exploratory evidence.",
+        title: "Need satisfaction linked hope with both positive and negative affect.",
+        text: "Joint multilevel path models also supported an indirect association between stress and positive affect through need satisfaction. For stress and negative affect, this estimate was small and sensitive to statistical uncertainty. Students reported all measures in the same daily survey.",
       },
     ],
     figures: case1Figures,
+    indirectAssociations: [
+      ["Hope", "Positive", "0.15651", "[0.12436, 0.19170]"],
+      ["Hope", "Negative", "−0.07835", "[−0.11190, −0.04782]"],
+      ["Academic stress", "Positive", "−0.04242", "[−0.05910, −0.02703]"],
+      ["Academic stress", "Negative", "0.01324", "[0.00006, 0.02678]"],
+    ],
   },
   {
     label: "Case 2",
@@ -431,6 +446,7 @@ const mappingRows = [
                     <div>
                       <dt>Status</dt>
                       <dd>{item.status}</dd>
+                      {item.articleUrl && <dd><a href={item.articleUrl}>Read the journal abstract</a></dd>}
                     </div>
                     <div>
                       <dt>Research Overview</dt>
@@ -539,6 +555,33 @@ const mappingRows = [
                           </figure>
                         ))}
                       </div>
+                    </article>
+                  )}
+
+                  {item.indirectAssociations && (
+                    <article class="content-block">
+                      <h3>Manuscript tables</h3>
+                      {mainTables.map(table => (
+                        <details class="manuscript-table">
+                          <summary>{table.label}. {table.title}</summary>
+                          <ResearchTable table={table} />
+                        </details>
+                      ))}
+                      <p><a href="/portfolio/hope-diary-tables/">All supplementary tables</a> · <a href={hopeDiary.codeUrl}>Analysis code on GitHub</a></p>
+                      <div class="table-wrap">
+                        <table class="indirect-table">
+                          <caption>Same-day indirect associations through need satisfaction</caption>
+                          <thead>
+                            <tr><th scope="col">Predictor</th><th scope="col">Affect</th><th scope="col">Estimate</th><th scope="col">95% credible interval</th></tr>
+                          </thead>
+                          <tbody>
+                            {item.indirectAssociations.map(([predictor, affect, estimate, interval]) => (
+                              <tr><th scope="row">{predictor}</th><td>{affect}</td><td>{estimate}</td><td>{interval}</td></tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                      <p>Supplementary Table S8A. Estimates are unstandardized posterior medians from 311 students. For academic stress and negative affect, the lower interval bound was close to zero.</p>
                     </article>
                   )}
 
@@ -866,14 +909,14 @@ const mappingRows = [
 
       .figure-heading {
         display: flex;
+        flex-wrap: wrap;
         align-items: flex-end;
         justify-content: space-between;
-        gap: 24px;
+        gap: 8px 24px;
         margin-bottom: 18px;
       }
 
       .figure-heading p:last-child {
-        max-width: 360px;
         margin: 0;
         color: #555;
         font-size: 14px;
@@ -1017,6 +1060,13 @@ const mappingRows = [
         text-align: left;
         vertical-align: top;
       }
+
+      .indirect-table { min-width: 0; }
+      .manuscript-table { min-width: 0; border-bottom: 1px solid #ddd; }
+      .manuscript-table summary { cursor: pointer; padding: .65rem 0; }
+      .case-body { min-width: 0; }
+      .indirect-table caption { text-align: left; font-weight: 600; }
+      .indirect-table :is(th, td) { padding: 8px 6px; }
 
       th {
         color: #111;

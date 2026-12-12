@@ -1,5 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import { hopeDiary } from "../data/hopeDiary";
 import { site } from "../site";
 
 const { name, email, linkedinUrl } = site;
@@ -161,8 +162,8 @@ const research = [
   },
   {
     title: {
-      zh: "高中生主观幸福感、希望与学业压力",
-      en: "Subjective Well-being, Hope, and Academic Stress in High School Students",
+      zh: "考前一周的日常希望、学业压力、需要满足与情绪：七日日记的人内关联",
+      en: hopeDiary.title,
     },
     role: { zh: "共同主要研究者", en: "Co-Principal Investigator" },
     period: {
@@ -170,8 +171,9 @@ const research = [
       en: "May 2024 – Oct 2025",
     },
     portfolioHref: "/portfolio#case-1",
+    publication: hopeDiary,
     summary: {
-      zh: "分析七日日记数据，考察希望、考试压力和心理需要满足的日内波动与学生同日正负情绪的关联。",
+      zh: "分析 311 名学生的考前七日日记，考察同一名学生每天的希望、学业压力和心理需要满足与当天正负情绪的关联。",
       en: "Analyzed seven-day diary data to examine how daily fluctuations in hope, exam stress, and need satisfaction were associated with students' same-day positive and negative affect.",
     },
     methods: [
@@ -568,6 +570,12 @@ const skillGroups = [
                           <span data-lang="zh">查看作品集案例 ↗</span>
                           <span data-lang="en">View portfolio case ↗</span>
                         </a>
+                      )}
+                      {item.publication && (
+                        <p>
+                          <span data-lang="zh">{item.publication.accepted.zh}。<a href={item.publication.abstractUrl}>期刊摘要</a></span>
+                          <span data-lang="en">{item.publication.accepted.en}. <a href={item.publication.abstractUrl}>Journal abstract</a></span>
+                        </p>
                       )}
                     </div>
                   </article>

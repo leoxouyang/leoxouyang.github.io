@@ -1,0 +1,315 @@
+[
+  {
+    "label": "Table 1",
+    "title": "Sample Characteristics and Data Completeness",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Characteristic",
+          "Value"
+        ],
+        "rows": [
+          [
+            "A. Sample flow"
+          ],
+          [
+            "Participants in the full sample",
+            "359"
+          ],
+          [
+            "Participants not meeting the primary inclusion criterion",
+            "48"
+          ],
+          [
+            "Core-complete days among excluded students (0 / 1 / 2)",
+            "3 / 39 / 6"
+          ],
+          [
+            "Participants in the primary analysis sample",
+            "311"
+          ],
+          [
+            "Participants with seven core-complete days",
+            "192 (61.7% of primary sample)"
+          ],
+          [
+            "Classes represented",
+            "6"
+          ],
+          [
+            "B. Primary-sample demographics"
+          ],
+          [
+            "Age, years",
+            "M = 15.96, SD = 0.44, range = 15–17"
+          ],
+          [
+            "Female",
+            "255 (82.0%)"
+          ],
+          [
+            "Male",
+            "56 (18.0%)"
+          ],
+          [
+            "C. Diary data completeness"
+          ],
+          [
+            "Full sample: planned participant-days",
+            "2,513"
+          ],
+          [
+            "Full sample: observed participant-days",
+            "2,061 (82.0% of planned)"
+          ],
+          [
+            "Full sample: core-complete participant-days",
+            "2,040 (81.2% of planned)"
+          ],
+          [
+            "Primary sample: planned participant-days",
+            "2,177"
+          ],
+          [
+            "Primary sample: observed participant-days",
+            "2,006 (92.1% of planned)"
+          ],
+          [
+            "Primary sample: core-complete participant-days",
+            "1,989 (91.4% of planned)"
+          ]
+        ],
+        "note": "Note. The primary sample required at least three days with all five core scores valid. Observed participant-days include any submitted diary. Core-complete participant-days require valid positive affect, negative affect, hope, academic stress, and need satisfaction simultaneously. Model-complete observations require the corresponding affect outcome and the three daily predictors; consequently, each primary model used 1,990 observations, whereas 1,989 participant-days were complete on all five core variables."
+      }
+    ]
+  },
+  {
+    "label": "Table 2",
+    "title": "Descriptive Statistics and Reliability of Daily Study Variables",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Variable",
+          "N",
+          "Obs.",
+          "Items",
+          "Range",
+          "M",
+          "SD",
+          "ICC",
+          "α range",
+          "ω_W",
+          "ω_B"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "311",
+            "2,004",
+            "4",
+            "1–6",
+            "3.407",
+            "1.205",
+            ".361",
+            ".846–.924",
+            ".882",
+            ".963"
+          ],
+          [
+            "Negative affect",
+            "311",
+            "2,005",
+            "4",
+            "1–6",
+            "3.045",
+            "1.131",
+            ".391",
+            ".807–.884",
+            ".785",
+            ".919"
+          ],
+          [
+            "Hope",
+            "311",
+            "2,001",
+            "6",
+            "1–8",
+            "4.480",
+            "1.707",
+            ".666",
+            ".887–.961",
+            ".867",
+            ".975"
+          ],
+          [
+            "Academic stress",
+            "311",
+            "2,006",
+            "1",
+            "1–10",
+            "5.806",
+            "2.101",
+            ".541",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "Need satisfaction",
+            "311",
+            "1,995",
+            "3",
+            "1–6",
+            "3.773",
+            "1.099",
+            ".507",
+            ".586–.819",
+            ".654",
+            ".870"
+          ]
+        ],
+        "note": "Note. Means and standard deviations pool valid participant-day scores for descriptive purposes. Daily alpha is the range across seven diary days. Omega estimates are from two-level confirmatory factor analysis with robust maximum likelihood (MLR; Supplementary Table S2); the three-item need-satisfaction model is just identified, and academic stress is a single item. N denotes participants. Obs. denotes valid participant-day scores. ICC is the intraclass correlation. ωW and ωB denote within- and between-person composite reliability."
+      }
+    ]
+  },
+  {
+    "label": "Table 3",
+    "title": "Same-Day Within-Person Associations With Positive and Negative Affect (RQ1)",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Outcome and within-person predictor",
+          "B [95% CI]",
+          "β [95% CI]",
+          "FDR p"
+        ],
+        "rows": [
+          [
+            "Positive affect"
+          ],
+          [
+            "Hope",
+            "0.224 [0.174, 0.274]",
+            "0.229 [0.178, 0.280]",
+            "< .001"
+          ],
+          [
+            "Academic stress",
+            "−0.153 [−0.186, −0.121]",
+            "−0.224 [−0.271, −0.176]",
+            "< .001"
+          ],
+          [
+            "Need satisfaction",
+            "0.425 [0.357, 0.492]",
+            "0.340 [0.286, 0.394]",
+            "< .001"
+          ],
+          [
+            "Negative affect"
+          ],
+          [
+            "Hope",
+            "−0.189 [−0.252, −0.127]",
+            "−0.212 [−0.282, −0.142]",
+            "< .001"
+          ],
+          [
+            "Academic stress",
+            "0.145 [0.111, 0.180]",
+            "0.232 [0.177, 0.287]",
+            "< .001"
+          ],
+          [
+            "Need satisfaction",
+            "−0.178 [−0.249, −0.106]",
+            "−0.155 [−0.218, −0.093]",
+            "< .001"
+          ]
+        ],
+        "note": "Note. B = unstandardized coefficient with Wald 95% confidence interval; β = within-person standardized coefficient (within-person predictor and outcome standard deviations). Models (1,990 participant-days nested in 311 participants) included linear Day, person-mean-centered hope, academic stress, and need satisfaction, their participant means, a random intercept, and mutually uncorrelated random slopes. All six FDR-adjusted p values (Benjamini–Hochberg, six focal tests) were < .001. Complete coefficients, standard errors, degrees of freedom, and robustness analyses are reported in Supplementary Tables S4–S6b."
+      }
+    ]
+  },
+  {
+    "label": "Table 4",
+    "title": "Linear Time Trends and Categorical-Day Comparisons",
+    "panels": [
+      {
+        "title": "",
+        "headers": [
+          "Variable",
+          "B",
+          "SE",
+          "df",
+          "95% CI",
+          "FDR p",
+          "LR χ²",
+          "Δdf",
+          "LR p"
+        ],
+        "rows": [
+          [
+            "Positive affect",
+            "−0.057",
+            "0.011",
+            "1708.2",
+            "[−0.078, −0.035]",
+            "< .001",
+            "128.80",
+            "5",
+            "< .001"
+          ],
+          [
+            "Negative affect",
+            "0.046",
+            "0.010",
+            "1708.4",
+            "[0.026, 0.066]",
+            "< .001",
+            "36.49",
+            "5",
+            "< .001"
+          ],
+          [
+            "Hope",
+            "−0.091",
+            "0.011",
+            "1695.1",
+            "[−0.113, −0.070]",
+            "< .001",
+            "18.08",
+            "5",
+            ".003"
+          ],
+          [
+            "Academic stress",
+            "0.108",
+            "0.016",
+            "1702.2",
+            "[0.077, 0.140]",
+            "< .001",
+            "19.81",
+            "5",
+            ".001"
+          ],
+          [
+            "Need satisfaction",
+            "−0.073",
+            "0.009",
+            "1694.8",
+            "[−0.090, −0.056]",
+            "< .001",
+            "28.44",
+            "5",
+            "< .001"
+          ]
+        ],
+        "note": "Note. B is the unstandardized change per diary day from the linear random-intercept model. The FDR p column reports BH-adjusted p values for the five linear trends. LR χ² and LR p refer to the likelihood-ratio comparison of linear and categorical diary day, fitted by maximum likelihood."
+      }
+    ]
+  }
+]

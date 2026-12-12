@@ -1,0 +1,39 @@
+---
+interface Props {
+  table: {
+    label: string;
+    title: string;
+    panels: { title: string; headers: string[]; rows: string[][]; note: string }[];
+  };
+}
+const { table } = Astro.props;
+---
+
+{table.panels.map(panel => (
+  <div class="panel">
+    <div class="scroll" tabindex="0" role="region" aria-label={table.label + " " + (panel.title || table.title)}>
+      <table>
+        <caption>{panel.title || table.title}</caption>
+        <thead><tr>{panel.headers.map(header => <th scope="col">{header}</th>)}</tr></thead>
+        <tbody>
+          {panel.rows.map(row => (
+            <tr>{row.length === 1
+              ? <th colspan={panel.headers.length}>{row[0]}</th>
+              : row.map((cell, i) => i === 0 ? <th scope="row">{cell}</th> : <td>{cell}</td>)}</tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    {panel.note && <p>{panel.note}</p>}
+  </div>
+))}
+<style>
+  .panel { min-width: 0; margin: 1rem 0 1.5rem; }
+  .scroll { overflow-x: auto; max-width: 100%; }
+  table { border-collapse: collapse; width: 100%; font-size: .875rem; font-variant-numeric: tabular-nums; line-height: 1.45; }
+  caption { text-align: left; font-weight: 600; padding-bottom: .5rem; }
+  th, td { padding: .55rem .65rem; border-bottom: 1px solid #ddd; text-align: left; vertical-align: top; min-width: 4em; }
+  th { font-weight: 600; }
+  thead, th[colspan] { background: #f5f5f5; }
+  p { margin: .6rem 0 0; color: #555; font-size: .86rem; line-height: 1.55; }
+</style>

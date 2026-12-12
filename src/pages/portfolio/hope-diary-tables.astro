@@ -1,0 +1,34 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import ResearchTable from "../../components/ResearchTable.astro";
+import tables from "../../data/hope-diary-supplement.json";
+import { hopeDiary } from "../../data/hopeDiary";
+const anchor = (label: string) => label.toLowerCase().replace(" ", "-");
+---
+<Layout active="portfolio" title="Hope diary study | Supplementary tables" description="Supplementary tables from the seven-day diary study of hope, academic stress, need satisfaction and affect.">
+  <main>
+    <a href="/portfolio/#case-1">← Hope diary case study</a>
+    <h1>Supplementary tables</h1>
+    <p>{hopeDiary.title}</p>
+    <p><a href={hopeDiary.abstractUrl}>Journal abstract</a> · <a href={hopeDiary.codeUrl}>Analysis code on GitHub</a></p>
+    <nav id="contents" aria-label="Table of contents">
+      <h2>Contents</h2>
+      <ul>{tables.map(table => <li><a href={'#'+anchor(table.label)}>{table.label}. {table.title}</a></li>)}</ul>
+    </nav>
+    {tables.map(table => (
+      <section id={anchor(table.label)}>
+        <h2>{table.label}. {table.title}</h2>
+        <ResearchTable table={table} />
+        <a href="#contents">Back to contents</a>
+      </section>
+    ))}
+  </main>
+</Layout>
+<style>
+  main { max-width: 74rem; margin: auto; padding: 7rem clamp(1rem, 4vw, 3rem) 4rem; font: 1rem/1.55 system-ui, sans-serif; color: #222; }
+  a { color: inherit; text-underline-offset: .15em; }
+  nav, section { scroll-margin-top: 5rem; margin-top: 2rem; border-top: 1px solid #ddd; }
+  ul { padding-left: 1.2rem; }
+  li { padding: .2rem 0; }
+  @media (min-width: 52rem) { ul { columns: 2; column-gap: 3rem; } li { break-inside: avoid; } }
+</style>
